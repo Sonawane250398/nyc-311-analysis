@@ -1,0 +1,871 @@
+{
+  "total_rows": 19670947,
+  "due_populated_total": 68961,
+  "due_by_agency": [
+    [
+      "DSNY",
+      68945
+    ],
+    [
+      "DPR",
+      16
+    ]
+  ],
+  "dsny_total": 2250271,
+  "dsny_due": 68945,
+  "dpr_due": 16,
+  "cohort_n": 68945,
+  "cohort_valid_closed_n": 68482,
+  "cohort_status": [
+    [
+      "Closed",
+      68503
+    ],
+    [
+      "Open",
+      429
+    ],
+    [
+      "Pending",
+      13
+    ]
+  ],
+  "cohort_closed_missing_or_invalid": 21,
+  "cohort_by_year": [
+    [
+      2020,
+      4170
+    ],
+    [
+      2021,
+      4123
+    ],
+    [
+      2022,
+      11939
+    ],
+    [
+      2023,
+      12477
+    ],
+    [
+      2024,
+      19622
+    ],
+    [
+      2025,
+      16614
+    ]
+  ],
+  "dsny_by_year": [
+    [
+      2020,
+      461395,
+      4170
+    ],
+    [
+      2021,
+      548662,
+      4123
+    ],
+    [
+      2022,
+      305249,
+      11939
+    ],
+    [
+      2023,
+      302029,
+      12477
+    ],
+    [
+      2024,
+      306156,
+      19622
+    ],
+    [
+      2025,
+      326780,
+      16614
+    ]
+  ],
+  "cohort_by_type": [
+    [
+      "Graffiti",
+      68945,
+      75645,
+      91.14
+    ]
+  ],
+  "dsny_types_without_due": [
+    [
+      "Request Large Bulky Item Collection",
+      632148
+    ],
+    [
+      "Derelict Vehicles",
+      267195
+    ],
+    [
+      "Dirty Condition",
+      224713
+    ],
+    [
+      "Missed Collection",
+      220190
+    ],
+    [
+      "Illegal Dumping",
+      148578
+    ],
+    [
+      "Missed Collection (All Materials)",
+      82824
+    ],
+    [
+      "Obstruction",
+      71122
+    ],
+    [
+      "Vendor Enforcement",
+      69051
+    ],
+    [
+      "Dirty Conditions",
+      68224
+    ],
+    [
+      "Sanitation Condition",
+      62768
+    ],
+    [
+      "Residential Disposal Complaint",
+      51712
+    ],
+    [
+      "Dead Animal",
+      43599
+    ],
+    [
+      "Street Sweeping Complaint",
+      34184
+    ],
+    [
+      "Electronics Waste Appointment",
+      32874
+    ],
+    [
+      "Snow or Ice",
+      28028
+    ],
+    [
+      "Illegal Posting",
+      17045
+    ],
+    [
+      "Litter Basket Request",
+      15362
+    ],
+    [
+      "Sanitation Worker or Vehicle Complaint",
+      12895
+    ],
+    [
+      "Other Enforcement",
+      11849
+    ],
+    [
+      "Commercial Disposal Complaint",
+      10702
+    ],
+    [
+      "Snow",
+      9415
+    ],
+    [
+      "Abandoned Bike",
+      8791
+    ],
+    [
+      "Lot Condition",
+      7837
+    ],
+    [
+      "Dumpster Complaint",
+      7776
+    ],
+    [
+      "Litter Basket Complaint",
+      6195
+    ],
+    [
+      "Overflowing Litter Baskets",
+      4568
+    ],
+    [
+      "Vacant Lot",
+      3962
+    ],
+    [
+      "Litter Basket / Request",
+      3950
+    ],
+    [
+      "Storm",
+      3005
+    ],
+    [
+      "Derelict Bicycle",
+      2930
+    ],
+    [
+      "Snow Removal",
+      2745
+    ],
+    [
+      "Sweeping/Missed",
+      2736
+    ],
+    [
+      "Highway Condition",
+      1170
+    ],
+    [
+      "Seasonal Collection",
+      790
+    ],
+    [
+      "Adopt-A-Basket",
+      766
+    ],
+    [
+      "Recycling Enforcement",
+      646
+    ],
+    [
+      "Sweeping/Inadequate",
+      537
+    ],
+    [
+      "Collection Truck Noise",
+      492
+    ],
+    [
+      "Recycling Basket Complaint",
+      372
+    ],
+    [
+      "Incorrect Data",
+      358
+    ],
+    [
+      "Institution Disposal Complaint",
+      242
+    ],
+    [
+      "Sweeping/Missed-Inadequate",
+      60
+    ],
+    [
+      "Retailer Complaint",
+      53
+    ],
+    [
+      "Unspecified",
+      41
+    ],
+    [
+      "Transfer Station Complaint",
+      39
+    ],
+    [
+      "Oil or Gas Spill",
+      29
+    ],
+    [
+      "Overflowing Recycling Baskets",
+      21
+    ],
+    [
+      "Foam Ban Enforcement",
+      13
+    ],
+    [
+      "DSNY Internal",
+      13
+    ],
+    [
+      "Employee Behavior",
+      4
+    ],
+    [
+      "DSNY Spillage",
+      4
+    ],
+    [
+      "Electronics Waste",
+      2
+    ],
+    [
+      "Change Collection Schedule",
+      1
+    ]
+  ],
+  "cohort_by_borough": [
+    [
+      "BROOKLYN",
+      37166
+    ],
+    [
+      "MANHATTAN",
+      14724
+    ],
+    [
+      "QUEENS",
+      8994
+    ],
+    [
+      "BRONX",
+      6945
+    ],
+    [
+      "STATEN ISLAND",
+      1116
+    ]
+  ],
+  "dsny_by_borough": [
+    [
+      "BROOKLYN",
+      800108,
+      4.65
+    ],
+    [
+      "QUEENS",
+      641221,
+      1.4
+    ],
+    [
+      "MANHATTAN",
+      328111,
+      4.49
+    ],
+    [
+      "BRONX",
+      258169,
+      2.69
+    ],
+    [
+      "STATEN ISLAND",
+      213778,
+      0.52
+    ],
+    [
+      "(missing)",
+      6745,
+      0.0
+    ],
+    [
+      "Unspecified",
+      2139,
+      0.0
+    ]
+  ],
+  "cohort_by_status_vs_dsny": [
+    [
+      "Closed",
+      2233333,
+      68503,
+      3.07
+    ],
+    [
+      "In Progress",
+      8948,
+      0,
+      0.0
+    ],
+    [
+      "Open",
+      2407,
+      429,
+      17.82
+    ],
+    [
+      "Unspecified",
+      2286,
+      0,
+      0.0
+    ],
+    [
+      "Assigned",
+      2111,
+      0,
+      0.0
+    ],
+    [
+      "Pending",
+      1186,
+      13,
+      1.1
+    ]
+  ],
+  "cohort_by_channel": [
+    [
+      "UNKNOWN",
+      68945
+    ]
+  ],
+  "dsny_by_channel": [
+    [
+      "PHONE",
+      1278674,
+      0.0
+    ],
+    [
+      "ONLINE",
+      680480,
+      0.0
+    ],
+    [
+      "MOBILE",
+      150733,
+      0.0
+    ],
+    [
+      "UNKNOWN",
+      139400,
+      49.46
+    ],
+    [
+      "OTHER",
+      984,
+      0.0
+    ]
+  ],
+  "cohort_top_descriptors": [
+    [
+      "Graffiti",
+      "Graffiti",
+      68945
+    ]
+  ],
+  "gap_hours": {
+    "n": 68945,
+    "n_negative": 0,
+    "n_zero": 0,
+    "median_h": 720.0,
+    "p25_h": 720.0,
+    "p75_h": 1575.85,
+    "p90_h": 3877.8,
+    "min_h": 120.02,
+    "max_h": 29883.18
+  },
+  "gap_days_hist": [
+    [
+      30,
+      30583
+    ],
+    [
+      6,
+      8171
+    ],
+    [
+      7,
+      2427
+    ],
+    [
+      8,
+      1989
+    ],
+    [
+      5,
+      1030
+    ],
+    [
+      146,
+      950
+    ],
+    [
+      147,
+      916
+    ],
+    [
+      9,
+      660
+    ],
+    [
+      148,
+      466
+    ],
+    [
+      63,
+      401
+    ],
+    [
+      39,
+      379
+    ],
+    [
+      114,
+      332
+    ],
+    [
+      56,
+      288
+    ],
+    [
+      65,
+      275
+    ],
+    [
+      149,
+      274
+    ]
+  ],
+  "gap_hours_top": [
+    [
+      720.0,
+      30348
+    ],
+    [
+      138.1,
+      85
+    ],
+    [
+      136.0,
+      82
+    ],
+    [
+      139.5,
+      79
+    ],
+    [
+      136.6,
+      79
+    ],
+    [
+      137.6,
+      78
+    ],
+    [
+      139.1,
+      77
+    ],
+    [
+      139.4,
+      76
+    ],
+    [
+      141.3,
+      76
+    ],
+    [
+      136.1,
+      75
+    ],
+    [
+      135.0,
+      75
+    ],
+    [
+      134.6,
+      70
+    ]
+  ],
+  "due_time_of_day": [
+    0,
+    10,
+    0,
+    0
+  ],
+  "due_hour_hist_top": [
+    [
+      10,
+      9022
+    ],
+    [
+      6,
+      8022
+    ],
+    [
+      9,
+      7547
+    ],
+    [
+      2,
+      6154
+    ],
+    [
+      14,
+      5720
+    ],
+    [
+      7,
+      4552
+    ]
+  ],
+  "modal_gap_by_type": [
+    [
+      "Graffiti",
+      68945,
+      30,
+      30583,
+      44.4
+    ]
+  ],
+  "due_weekend_share": [
+    32.7,
+    15.58
+  ],
+  "due_vs_action_updated": [
+    68945,
+    0,
+    27011,
+    41934
+  ],
+  "late_overall": {
+    "n": 68482,
+    "n_late": 40094,
+    "pct_late": 58.55,
+    "median_offset_h": 714.3,
+    "p25_h": -540.82,
+    "p75_h": 1766.32,
+    "p90_h": 7593.57
+  },
+  "late_subset_medians": [
+    935.88,
+    585.74,
+    8697.57,
+    91358.51,
+    0
+  ],
+  "late_by_year": [
+    [
+      2020,
+      4092,
+      3965,
+      96.9,
+      4286.32,
+      4334.32,
+      225.68,
+      28964.06
+    ],
+    [
+      2021,
+      4086,
+      3949,
+      96.65,
+      7981.52,
+      8193.57,
+      418.48,
+      12553.47
+    ],
+    [
+      2022,
+      11849,
+      10975,
+      92.62,
+      3853.74,
+      4161.57,
+      634.26,
+      8697.57
+    ],
+    [
+      2023,
+      12460,
+      5466,
+      43.87,
+      -297.34,
+      868.1,
+      591.49,
+      939.34
+    ],
+    [
+      2024,
+      19575,
+      8637,
+      44.12,
+      -250.9,
+      716.08,
+      546.9,
+      716.44
+    ],
+    [
+      2025,
+      16420,
+      7102,
+      43.25,
+      -330.47,
+      716.01,
+      612.14,
+      716.59
+    ]
+  ],
+  "late_by_type_all": [
+    [
+      "Graffiti",
+      68482,
+      40094,
+      58.55,
+      714.3,
+      935.88,
+      585.74,
+      7593.57
+    ]
+  ],
+  "late_by_borough": [
+    [
+      "BROOKLYN",
+      36862,
+      22805,
+      61.87,
+      715.29,
+      889.57,
+      584.6,
+      7713.57
+    ],
+    [
+      "MANHATTAN",
+      14661,
+      7106,
+      48.47,
+      -131.28,
+      935.88,
+      608.24,
+      6349.52
+    ],
+    [
+      "QUEENS",
+      8955,
+      6107,
+      68.2,
+      716.2,
+      1203.5,
+      560.55,
+      7689.57
+    ],
+    [
+      "BRONX",
+      6891,
+      3302,
+      47.92,
+      -89.87,
+      1142.32,
+      563.71,
+      6917.87
+    ],
+    [
+      "STATEN ISLAND",
+      1113,
+      774,
+      69.54,
+      715.91,
+      716.8,
+      516.43,
+      6544.82
+    ]
+  ],
+  "dsny_valid_closed": 2233262,
+  "followups": {
+    "graffiti_by_year": [
+      [
+        2020,
+        4668,
+        4170
+      ],
+      [
+        2021,
+        4386,
+        4123
+      ],
+      [
+        2022,
+        12979,
+        11939
+      ],
+      [
+        2023,
+        13595,
+        12477
+      ],
+      [
+        2024,
+        21694,
+        19622
+      ],
+      [
+        2025,
+        18323,
+        16614
+      ]
+    ],
+    "late_excl_future": [
+      [
+        67728,
+        39464,
+        58.27
+      ]
+    ],
+    "gap_2024_2025_top": [
+      [
+        2024,
+        30,
+        12177
+      ],
+      [
+        2024,
+        6,
+        3823
+      ],
+      [
+        2024,
+        7,
+        1345
+      ],
+      [
+        2024,
+        8,
+        1044
+      ],
+      [
+        2024,
+        5,
+        471
+      ],
+      [
+        2024,
+        9,
+        325
+      ],
+      [
+        2024,
+        10,
+        68
+      ],
+      [
+        2024,
+        43,
+        19
+      ],
+      [
+        2024,
+        48,
+        19
+      ],
+      [
+        2024,
+        51,
+        18
+      ],
+      [
+        2024,
+        44,
+        18
+      ],
+      [
+        2024,
+        42,
+        17
+      ]
+    ]
+  }
+}

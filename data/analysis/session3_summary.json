@@ -1,0 +1,1942 @@
+{
+ "counts": {
+  "total_rows": 19670947,
+  "valid_closed": 19348919,
+  "excluded_over_365d": 294981,
+  "headline_n": 19053938,
+  "future_closed_after_2025": 122028
+ },
+ "volume_by_year": [
+  {
+   "year": 2020,
+   "n": 2942024,
+   "share_pct": 14.96
+  },
+  {
+   "year": 2021,
+   "n": 3220882,
+   "share_pct": 16.37
+  },
+  {
+   "year": 2022,
+   "n": 3169960,
+   "share_pct": 16.11
+  },
+  {
+   "year": 2023,
+   "n": 3224723,
+   "share_pct": 16.39
+  },
+  {
+   "year": 2024,
+   "n": 3457597,
+   "share_pct": 17.58
+  },
+  {
+   "year": 2025,
+   "n": 3655761,
+   "share_pct": 18.58
+  }
+ ],
+ "volume_by_agency": [
+  {
+   "agency": "NYPD",
+   "agency_name": "New York City Police Department",
+   "n": 8623531,
+   "share_pct": 43.84
+  },
+  {
+   "agency": "HPD",
+   "agency_name": "Department of Housing Preservation and Development",
+   "n": 3842334,
+   "share_pct": 19.53
+  },
+  {
+   "agency": "DSNY",
+   "agency_name": "Department of Sanitation",
+   "n": 2250271,
+   "share_pct": 11.44
+  },
+  {
+   "agency": "DOT",
+   "agency_name": "Department of Transportation",
+   "n": 1288026,
+   "share_pct": 6.55
+  },
+  {
+   "agency": "DEP",
+   "agency_name": "Department of Environmental Protection",
+   "n": 1033542,
+   "share_pct": 5.25
+  },
+  {
+   "agency": "DPR",
+   "agency_name": "Department of Parks and Recreation",
+   "n": 747152,
+   "share_pct": 3.8
+  },
+  {
+   "agency": "DOB",
+   "agency_name": "Department of Buildings",
+   "n": 573598,
+   "share_pct": 2.92
+  },
+  {
+   "agency": "DOHMH",
+   "agency_name": "Department of Health and Mental Hygiene",
+   "n": 481360,
+   "share_pct": 2.45
+  },
+  {
+   "agency": "DHS",
+   "agency_name": "Department of Homeless Services",
+   "n": 262932,
+   "share_pct": 1.34
+  },
+  {
+   "agency": "TLC",
+   "agency_name": "Taxi and Limousine Commission",
+   "n": 175160,
+   "share_pct": 0.89
+  },
+  {
+   "agency": "EDC",
+   "agency_name": "Economic Development Corporation",
+   "n": 170859,
+   "share_pct": 0.87
+  },
+  {
+   "agency": "DCWP",
+   "agency_name": "Department of Consumer and Worker Protection",
+   "n": 110100,
+   "share_pct": 0.56
+  },
+  {
+   "agency": "OSE",
+   "agency_name": "Mayor's Office of Special Enforcement",
+   "n": 70955,
+   "share_pct": 0.36
+  },
+  {
+   "agency": "DCA",
+   "agency_name": "Department of Consumer Affairs",
+   "n": 27905,
+   "share_pct": 0.14
+  },
+  {
+   "agency": "DOE",
+   "agency_name": "Department of Education",
+   "n": 8117,
+   "share_pct": 0.04
+  },
+  {
+   "agency": "DFTA",
+   "agency_name": "Department for the Aging",
+   "n": 2605,
+   "share_pct": 0.01
+  },
+  {
+   "agency": "OOS",
+   "agency_name": "Office of the Sheriff",
+   "n": 1111,
+   "share_pct": 0.01
+  },
+  {
+   "agency": "OTI",
+   "agency_name": "Office of Technology and Innovation",
+   "n": 719,
+   "share_pct": 0.0
+  },
+  {
+   "agency": "DOITT",
+   "agency_name": "Department of Information Technology and Telecommunications",
+   "n": 669,
+   "share_pct": 0.0
+  },
+  {
+   "agency": "3-1-1",
+   "agency_name": "3-1-1",
+   "n": 1,
+   "share_pct": 0.0
+  }
+ ],
+ "volume_by_borough": [
+  {
+   "borough": "BROOKLYN",
+   "n": 5868610,
+   "share_pct": 29.83
+  },
+  {
+   "borough": "QUEENS",
+   "n": 4702667,
+   "share_pct": 23.91
+  },
+  {
+   "borough": "BRONX",
+   "n": 4216953,
+   "share_pct": 21.44
+  },
+  {
+   "borough": "MANHATTAN",
+   "n": 3983242,
+   "share_pct": 20.25
+  },
+  {
+   "borough": "STATEN ISLAND",
+   "n": 823383,
+   "share_pct": 4.19
+  },
+  {
+   "borough": "(missing)",
+   "n": 38433,
+   "share_pct": 0.2
+  },
+  {
+   "borough": "Unspecified",
+   "n": 37659,
+   "share_pct": 0.19
+  }
+ ],
+ "top15_overall": [
+  {
+   "complaint_type": "Illegal Parking",
+   "n": 2478000,
+   "share_pct": 12.6
+  },
+  {
+   "complaint_type": "Noise - Residential",
+   "n": 2287530,
+   "share_pct": 11.63
+  },
+  {
+   "complaint_type": "HEAT/HOT WATER",
+   "n": 1439231,
+   "share_pct": 7.32
+  },
+  {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1027860,
+   "share_pct": 5.23
+  },
+  {
+   "complaint_type": "Blocked Driveway",
+   "n": 934597,
+   "share_pct": 4.75
+  },
+  {
+   "complaint_type": "Request Large Bulky Item Collection",
+   "n": 632148,
+   "share_pct": 3.21
+  },
+  {
+   "complaint_type": "UNSANITARY CONDITION",
+   "n": 605816,
+   "share_pct": 3.08
+  },
+  {
+   "complaint_type": "Street Condition",
+   "n": 410509,
+   "share_pct": 2.09
+  },
+  {
+   "complaint_type": "Noise - Vehicle",
+   "n": 374275,
+   "share_pct": 1.9
+  },
+  {
+   "complaint_type": "Water System",
+   "n": 364688,
+   "share_pct": 1.85
+  },
+  {
+   "complaint_type": "Noise - Commercial",
+   "n": 359091,
+   "share_pct": 1.83
+  },
+  {
+   "complaint_type": "Abandoned Vehicle",
+   "n": 348152,
+   "share_pct": 1.77
+  },
+  {
+   "complaint_type": "PLUMBING",
+   "n": 343428,
+   "share_pct": 1.75
+  },
+  {
+   "complaint_type": "PAINT/PLASTER",
+   "n": 320063,
+   "share_pct": 1.63
+  },
+  {
+   "complaint_type": "Noise",
+   "n": 301409,
+   "share_pct": 1.53
+  }
+ ],
+ "top15_share_pct": 62.16,
+ "top15_trend": {
+  "Abandoned Vehicle": {
+   "2020": 33758,
+   "2025": 67903,
+   "change_pct": 101.1
+  },
+  "Blocked Driveway": {
+   "2020": 116755,
+   "2025": 172723,
+   "change_pct": 47.9
+  },
+  "HEAT/HOT WATER": {
+   "2020": 165016,
+   "2025": 315948,
+   "change_pct": 91.5
+  },
+  "Illegal Parking": {
+   "2020": 194281,
+   "2025": 577257,
+   "change_pct": 197.1
+  },
+  "Noise": {
+   "2020": 44988,
+   "2025": 55741,
+   "change_pct": 23.9
+  },
+  "Noise - Commercial": {
+   "2020": 43786,
+   "2025": 63958,
+   "change_pct": 46.1
+  },
+  "Noise - Residential": {
+   "2020": 407093,
+   "2025": 463349,
+   "change_pct": 13.8
+  },
+  "Noise - Street/Sidewalk": {
+   "2020": 206734,
+   "2025": 173049,
+   "change_pct": -16.3
+  },
+  "Noise - Vehicle": {
+   "2020": 81193,
+   "2025": 43223,
+   "change_pct": -46.8
+  },
+  "PAINT/PLASTER": {
+   "2020": 33077,
+   "2025": 59248,
+   "change_pct": 79.1
+  },
+  "PLUMBING": {
+   "2020": 37161,
+   "2025": 69555,
+   "change_pct": 87.2
+  },
+  "Request Large Bulky Item Collection": {
+   "2020": 282109,
+   "2025": 0,
+   "change_pct": -100.0
+  },
+  "Street Condition": {
+   "2020": 52733,
+   "2025": 70330,
+   "change_pct": 33.4
+  },
+  "UNSANITARY CONDITION": {
+   "2020": 62111,
+   "2025": 117759,
+   "change_pct": 89.6
+  },
+  "Water System": {
+   "2020": 50558,
+   "2025": 76692,
+   "change_pct": 51.7
+  }
+ },
+ "resolution_overall": {
+  "headline": {
+   "n": 19053938,
+   "median_h": 7.06,
+   "p90_h": 431.11,
+   "mean_h": 224.39
+  },
+  "with_over_365d": {
+   "n": 19348919,
+   "median_h": 7.97,
+   "p90_h": 533.82,
+   "mean_h": 537.39
+  }
+ },
+ "resolution_by_agency": [
+  {
+   "agency": "NYPD",
+   "n": 8622427,
+   "median_h": 0.88,
+   "p90_h": 5.1
+  },
+  {
+   "agency": "DOHMH",
+   "n": 384526,
+   "median_h": 4.85,
+   "p90_h": 1496.71
+  },
+  {
+   "agency": "DHS",
+   "n": 208168,
+   "median_h": 5.47,
+   "p90_h": 133.16
+  },
+  {
+   "agency": "OSE",
+   "n": 69988,
+   "median_h": 15.03,
+   "p90_h": 840.47
+  },
+  {
+   "agency": "DEP",
+   "n": 1020910,
+   "median_h": 20.88,
+   "p90_h": 189.55
+  },
+  {
+   "agency": "DCWP",
+   "n": 106423,
+   "median_h": 41.66,
+   "p90_h": 738.49
+  },
+  {
+   "agency": "DOT",
+   "n": 1216964,
+   "median_h": 41.96,
+   "p90_h": 527.37
+  },
+  {
+   "agency": "DCA",
+   "n": 27734,
+   "median_h": 43.47,
+   "p90_h": 3662.71
+  },
+  {
+   "agency": "DSNY",
+   "n": 2219257,
+   "median_h": 52.72,
+   "p90_h": 242.03
+  },
+  {
+   "agency": "HPD",
+   "n": 3824739,
+   "median_h": 101.93,
+   "p90_h": 967.04
+  },
+  {
+   "agency": "OTI",
+   "n": 682,
+   "median_h": 242.1,
+   "p90_h": 673.57
+  },
+  {
+   "agency": "DOB",
+   "n": 547817,
+   "median_h": 244.9,
+   "p90_h": 3159.49
+  },
+  {
+   "agency": "DPR",
+   "n": 548599,
+   "median_h": 284.31,
+   "p90_h": 4903.02
+  },
+  {
+   "agency": "DOE",
+   "n": 7467,
+   "median_h": 304.25,
+   "p90_h": 4242.67
+  },
+  {
+   "agency": "DOITT",
+   "n": 669,
+   "median_h": 311.26,
+   "p90_h": 2046.91
+  },
+  {
+   "agency": "DFTA",
+   "n": 2602,
+   "median_h": 339.74,
+   "p90_h": 619.21
+  },
+  {
+   "agency": "EDC",
+   "n": 97501,
+   "median_h": 884.89,
+   "p90_h": 4316.74
+  },
+  {
+   "agency": "OOS",
+   "n": 1111,
+   "median_h": 1008.25,
+   "p90_h": 1142.63
+  },
+  {
+   "agency": "TLC",
+   "n": 146354,
+   "median_h": 1211.58,
+   "p90_h": 3842.56
+  }
+ ],
+ "resolution_by_type": [
+  {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1027669,
+   "median_h": 0.62,
+   "p90_h": 3.06
+  },
+  {
+   "complaint_type": "Noise - Commercial",
+   "n": 359012,
+   "median_h": 0.63,
+   "p90_h": 2.98
+  },
+  {
+   "complaint_type": "Noise - Vehicle",
+   "n": 374254,
+   "median_h": 0.64,
+   "p90_h": 3.36
+  },
+  {
+   "complaint_type": "Noise - Residential",
+   "n": 2286880,
+   "median_h": 0.84,
+   "p90_h": 6.22
+  },
+  {
+   "complaint_type": "Illegal Parking",
+   "n": 2477914,
+   "median_h": 1.1,
+   "p90_h": 5.56
+  },
+  {
+   "complaint_type": "Blocked Driveway",
+   "n": 934557,
+   "median_h": 1.28,
+   "p90_h": 6.08
+  },
+  {
+   "complaint_type": "Abandoned Vehicle",
+   "n": 348147,
+   "median_h": 1.36,
+   "p90_h": 7.64
+  },
+  {
+   "complaint_type": "Water System",
+   "n": 361273,
+   "median_h": 4.83,
+   "p90_h": 202.88
+  },
+  {
+   "complaint_type": "Street Condition",
+   "n": 397765,
+   "median_h": 29.42,
+   "p90_h": 227.83
+  },
+  {
+   "complaint_type": "HEAT/HOT WATER",
+   "n": 1433841,
+   "median_h": 42.67,
+   "p90_h": 94.38
+  },
+  {
+   "complaint_type": "Noise",
+   "n": 300765,
+   "median_h": 53.77,
+   "p90_h": 196.98
+  },
+  {
+   "complaint_type": "Request Large Bulky Item Collection",
+   "n": 630147,
+   "median_h": 63.22,
+   "p90_h": 174.62
+  },
+  {
+   "complaint_type": "PAINT/PLASTER",
+   "n": 319175,
+   "median_h": 192.16,
+   "p90_h": 1167.4
+  },
+  {
+   "complaint_type": "PLUMBING",
+   "n": 342248,
+   "median_h": 213.32,
+   "p90_h": 1395.55
+  },
+  {
+   "complaint_type": "UNSANITARY CONDITION",
+   "n": 603403,
+   "median_h": 268.29,
+   "p90_h": 1454.33
+  }
+ ],
+ "resolution_by_borough": [
+  {
+   "borough": "(missing)",
+   "n": 32594,
+   "median_h": 2.0,
+   "p90_h": 305.6
+  },
+  {
+   "borough": "QUEENS",
+   "n": 4527350,
+   "median_h": 4.63,
+   "p90_h": 339.1
+  },
+  {
+   "borough": "MANHATTAN",
+   "n": 3811424,
+   "median_h": 5.79,
+   "p90_h": 583.14
+  },
+  {
+   "borough": "BROOKLYN",
+   "n": 5696479,
+   "median_h": 7.26,
+   "p90_h": 427.68
+  },
+  {
+   "borough": "BRONX",
+   "n": 4158811,
+   "median_h": 9.73,
+   "p90_h": 417.79
+  },
+  {
+   "borough": "STATEN ISLAND",
+   "n": 792927,
+   "median_h": 24.0,
+   "p90_h": 366.49
+  },
+  {
+   "borough": "Unspecified",
+   "n": 34353,
+   "median_h": 53.2,
+   "p90_h": 1482.27
+  }
+ ],
+ "agency_year_trend": [
+  {
+   "agency": "DCA",
+   "year": 2020,
+   "n": 27734,
+   "median_h": 43.47,
+   "p90_h": 3662.71
+  },
+  {
+   "agency": "DCWP",
+   "year": 2020,
+   "n": 7058,
+   "median_h": 28.18,
+   "p90_h": 2412.03
+  },
+  {
+   "agency": "DCWP",
+   "year": 2021,
+   "n": 20335,
+   "median_h": 25.18,
+   "p90_h": 73.19
+  },
+  {
+   "agency": "DCWP",
+   "year": 2022,
+   "n": 23512,
+   "median_h": 25.73,
+   "p90_h": 75.38
+  },
+  {
+   "agency": "DCWP",
+   "year": 2023,
+   "n": 18013,
+   "median_h": 39.15,
+   "p90_h": 756.77
+  },
+  {
+   "agency": "DCWP",
+   "year": 2024,
+   "n": 19241,
+   "median_h": 92.23,
+   "p90_h": 783.26
+  },
+  {
+   "agency": "DCWP",
+   "year": 2025,
+   "n": 18264,
+   "median_h": 99.16,
+   "p90_h": 778.71
+  },
+  {
+   "agency": "DEP",
+   "year": 2020,
+   "n": 140403,
+   "median_h": 16.97,
+   "p90_h": 158.75
+  },
+  {
+   "agency": "DEP",
+   "year": 2021,
+   "n": 160961,
+   "median_h": 19.1,
+   "p90_h": 176.63
+  },
+  {
+   "agency": "DEP",
+   "year": 2022,
+   "n": 166994,
+   "median_h": 18.58,
+   "p90_h": 174.38
+  },
+  {
+   "agency": "DEP",
+   "year": 2023,
+   "n": 168766,
+   "median_h": 21.33,
+   "p90_h": 189.87
+  },
+  {
+   "agency": "DEP",
+   "year": 2024,
+   "n": 189250,
+   "median_h": 25.39,
+   "p90_h": 309.15
+  },
+  {
+   "agency": "DEP",
+   "year": 2025,
+   "n": 194536,
+   "median_h": 21.55,
+   "p90_h": 173.79
+  },
+  {
+   "agency": "DFTA",
+   "year": 2020,
+   "n": 2369,
+   "median_h": 368.06,
+   "p90_h": 623.22
+  },
+  {
+   "agency": "DFTA",
+   "year": 2021,
+   "n": 207,
+   "median_h": 18.56,
+   "p90_h": 82.45
+  },
+  {
+   "agency": "DFTA",
+   "year": 2022,
+   "n": 26,
+   "median_h": 24.72,
+   "p90_h": 67.59
+  },
+  {
+   "agency": "DHS",
+   "year": 2020,
+   "n": 26468,
+   "median_h": 1.83,
+   "p90_h": 11.34
+  },
+  {
+   "agency": "DHS",
+   "year": 2021,
+   "n": 38980,
+   "median_h": 4.57,
+   "p90_h": 87.15
+  },
+  {
+   "agency": "DHS",
+   "year": 2022,
+   "n": 45369,
+   "median_h": 7.25,
+   "p90_h": 121.32
+  },
+  {
+   "agency": "DHS",
+   "year": 2023,
+   "n": 27474,
+   "median_h": 6.76,
+   "p90_h": 132.72
+  },
+  {
+   "agency": "DHS",
+   "year": 2024,
+   "n": 24435,
+   "median_h": 4.77,
+   "p90_h": 394.93
+  },
+  {
+   "agency": "DHS",
+   "year": 2025,
+   "n": 45442,
+   "median_h": 8.05,
+   "p90_h": 257.87
+  },
+  {
+   "agency": "DOB",
+   "year": 2020,
+   "n": 85811,
+   "median_h": 171.67,
+   "p90_h": 2504.45
+  },
+  {
+   "agency": "DOB",
+   "year": 2021,
+   "n": 82369,
+   "median_h": 201.35,
+   "p90_h": 2213.4
+  },
+  {
+   "agency": "DOB",
+   "year": 2022,
+   "n": 87991,
+   "median_h": 249.72,
+   "p90_h": 2793.84
+  },
+  {
+   "agency": "DOB",
+   "year": 2023,
+   "n": 94239,
+   "median_h": 227.96,
+   "p90_h": 1978.06
+  },
+  {
+   "agency": "DOB",
+   "year": 2024,
+   "n": 97278,
+   "median_h": 328.5,
+   "p90_h": 4281.22
+  },
+  {
+   "agency": "DOB",
+   "year": 2025,
+   "n": 100129,
+   "median_h": 277.18,
+   "p90_h": 4277.02
+  },
+  {
+   "agency": "DOE",
+   "year": 2020,
+   "n": 874,
+   "median_h": 200.8,
+   "p90_h": 2223.84
+  },
+  {
+   "agency": "DOE",
+   "year": 2021,
+   "n": 776,
+   "median_h": 76.81,
+   "p90_h": 3187.46
+  },
+  {
+   "agency": "DOE",
+   "year": 2022,
+   "n": 1131,
+   "median_h": 160.52,
+   "p90_h": 5733.54
+  },
+  {
+   "agency": "DOE",
+   "year": 2023,
+   "n": 1399,
+   "median_h": 261.94,
+   "p90_h": 2691.19
+  },
+  {
+   "agency": "DOE",
+   "year": 2024,
+   "n": 1745,
+   "median_h": 590.42,
+   "p90_h": 3701.7
+  },
+  {
+   "agency": "DOE",
+   "year": 2025,
+   "n": 1542,
+   "median_h": 1010.24,
+   "p90_h": 5344.55
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2020,
+   "n": 34891,
+   "median_h": 0.0,
+   "p90_h": 466.05
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2021,
+   "n": 57686,
+   "median_h": 1.0,
+   "p90_h": 336.41
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2022,
+   "n": 57693,
+   "median_h": 0.0,
+   "p90_h": 120.0
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2023,
+   "n": 68308,
+   "median_h": 2.08,
+   "p90_h": 5163.6
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2024,
+   "n": 86192,
+   "median_h": 24.0,
+   "p90_h": 4525.8
+  },
+  {
+   "agency": "DOHMH",
+   "year": 2025,
+   "n": 79756,
+   "median_h": 24.14,
+   "p90_h": 1440.47
+  },
+  {
+   "agency": "DOITT",
+   "year": 2020,
+   "n": 426,
+   "median_h": 404.95,
+   "p90_h": 2640.37
+  },
+  {
+   "agency": "DOITT",
+   "year": 2021,
+   "n": 243,
+   "median_h": 210.59,
+   "p90_h": 823.92
+  },
+  {
+   "agency": "DOT",
+   "year": 2020,
+   "n": 189294,
+   "median_h": 31.37,
+   "p90_h": 595.57
+  },
+  {
+   "agency": "DOT",
+   "year": 2021,
+   "n": 211039,
+   "median_h": 48.83,
+   "p90_h": 677.98
+  },
+  {
+   "agency": "DOT",
+   "year": 2022,
+   "n": 225754,
+   "median_h": 31.32,
+   "p90_h": 652.96
+  },
+  {
+   "agency": "DOT",
+   "year": 2023,
+   "n": 187018,
+   "median_h": 40.28,
+   "p90_h": 419.24
+  },
+  {
+   "agency": "DOT",
+   "year": 2024,
+   "n": 198664,
+   "median_h": 45.76,
+   "p90_h": 384.39
+  },
+  {
+   "agency": "DOT",
+   "year": 2025,
+   "n": 205195,
+   "median_h": 46.45,
+   "p90_h": 409.71
+  },
+  {
+   "agency": "DPR",
+   "year": 2020,
+   "n": 110446,
+   "median_h": 216.93,
+   "p90_h": 3428.79
+  },
+  {
+   "agency": "DPR",
+   "year": 2021,
+   "n": 71335,
+   "median_h": 311.19,
+   "p90_h": 4211.31
+  },
+  {
+   "agency": "DPR",
+   "year": 2022,
+   "n": 72137,
+   "median_h": 457.14,
+   "p90_h": 5875.27
+  },
+  {
+   "agency": "DPR",
+   "year": 2023,
+   "n": 89504,
+   "median_h": 335.79,
+   "p90_h": 4224.46
+  },
+  {
+   "agency": "DPR",
+   "year": 2024,
+   "n": 112144,
+   "median_h": 379.68,
+   "p90_h": 6880.43
+  },
+  {
+   "agency": "DPR",
+   "year": 2025,
+   "n": 93033,
+   "median_h": 193.1,
+   "p90_h": 3428.47
+  },
+  {
+   "agency": "DSNY",
+   "year": 2020,
+   "n": 452962,
+   "median_h": 59.67,
+   "p90_h": 194.77
+  },
+  {
+   "agency": "DSNY",
+   "year": 2021,
+   "n": 540997,
+   "median_h": 60.5,
+   "p90_h": 194.08
+  },
+  {
+   "agency": "DSNY",
+   "year": 2022,
+   "n": 298546,
+   "median_h": 81.14,
+   "p90_h": 524.87
+  },
+  {
+   "agency": "DSNY",
+   "year": 2023,
+   "n": 298668,
+   "median_h": 46.44,
+   "p90_h": 284.32
+  },
+  {
+   "agency": "DSNY",
+   "year": 2024,
+   "n": 304473,
+   "median_h": 30.23,
+   "p90_h": 201.62
+  },
+  {
+   "agency": "DSNY",
+   "year": 2025,
+   "n": 323611,
+   "median_h": 32.72,
+   "p90_h": 174.06
+  },
+  {
+   "agency": "EDC",
+   "year": 2020,
+   "n": 10323,
+   "median_h": 563.17,
+   "p90_h": 2327.97
+  },
+  {
+   "agency": "EDC",
+   "year": 2021,
+   "n": 6010,
+   "median_h": 545.09,
+   "p90_h": 4007.23
+  },
+  {
+   "agency": "EDC",
+   "year": 2022,
+   "n": 4510,
+   "median_h": 813.27,
+   "p90_h": 1417.43
+  },
+  {
+   "agency": "EDC",
+   "year": 2023,
+   "n": 42309,
+   "median_h": 843.98,
+   "p90_h": 2024.23
+  },
+  {
+   "agency": "EDC",
+   "year": 2024,
+   "n": 24875,
+   "median_h": 840.68,
+   "p90_h": 3773.92
+  },
+  {
+   "agency": "EDC",
+   "year": 2025,
+   "n": 9474,
+   "median_h": 7633.68,
+   "p90_h": 8552.69
+  },
+  {
+   "agency": "HPD",
+   "year": 2020,
+   "n": 414397,
+   "median_h": 113.09,
+   "p90_h": 975.88
+  },
+  {
+   "agency": "HPD",
+   "year": 2021,
+   "n": 567108,
+   "median_h": 125.81,
+   "p90_h": 860.09
+  },
+  {
+   "agency": "HPD",
+   "year": 2022,
+   "n": 659392,
+   "median_h": 115.81,
+   "p90_h": 998.18
+  },
+  {
+   "agency": "HPD",
+   "year": 2023,
+   "n": 682144,
+   "median_h": 105.82,
+   "p90_h": 1209.97
+  },
+  {
+   "agency": "HPD",
+   "year": 2024,
+   "n": 730239,
+   "median_h": 92.42,
+   "p90_h": 857.21
+  },
+  {
+   "agency": "HPD",
+   "year": 2025,
+   "n": 771459,
+   "median_h": 79.19,
+   "p90_h": 955.2
+  },
+  {
+   "agency": "NYPD",
+   "year": 2020,
+   "n": 1269124,
+   "median_h": 0.58,
+   "p90_h": 4.93
+  },
+  {
+   "agency": "NYPD",
+   "year": 2021,
+   "n": 1312858,
+   "median_h": 0.73,
+   "p90_h": 3.16
+  },
+  {
+   "agency": "NYPD",
+   "year": 2022,
+   "n": 1382761,
+   "median_h": 0.94,
+   "p90_h": 4.38
+  },
+  {
+   "agency": "NYPD",
+   "year": 2023,
+   "n": 1392395,
+   "median_h": 0.77,
+   "p90_h": 4.23
+  },
+  {
+   "agency": "NYPD",
+   "year": 2024,
+   "n": 1547915,
+   "median_h": 1.06,
+   "p90_h": 6.48
+  },
+  {
+   "agency": "NYPD",
+   "year": 2025,
+   "n": 1717374,
+   "median_h": 1.26,
+   "p90_h": 6.76
+  },
+  {
+   "agency": "OOS",
+   "year": 2025,
+   "n": 1111,
+   "median_h": 1008.25,
+   "p90_h": 1142.63
+  },
+  {
+   "agency": "OSE",
+   "year": 2020,
+   "n": 54386,
+   "median_h": 55.34,
+   "p90_h": 1006.05
+  },
+  {
+   "agency": "OSE",
+   "year": 2021,
+   "n": 15602,
+   "median_h": 3.35,
+   "p90_h": 5.84
+  },
+  {
+   "agency": "OTI",
+   "year": 2022,
+   "n": 175,
+   "median_h": 145.53,
+   "p90_h": 769.36
+  },
+  {
+   "agency": "OTI",
+   "year": 2023,
+   "n": 155,
+   "median_h": 240.31,
+   "p90_h": 708.3
+  },
+  {
+   "agency": "OTI",
+   "year": 2024,
+   "n": 148,
+   "median_h": 190.03,
+   "p90_h": 629.69
+  },
+  {
+   "agency": "OTI",
+   "year": 2025,
+   "n": 204,
+   "median_h": 355.42,
+   "p90_h": 667.48
+  },
+  {
+   "agency": "TLC",
+   "year": 2020,
+   "n": 11271,
+   "median_h": 567.64,
+   "p90_h": 2274.7
+  },
+  {
+   "agency": "TLC",
+   "year": 2021,
+   "n": 11067,
+   "median_h": 85.27,
+   "p90_h": 2208.21
+  },
+  {
+   "agency": "TLC",
+   "year": 2022,
+   "n": 25816,
+   "median_h": 863.72,
+   "p90_h": 3283.84
+  },
+  {
+   "agency": "TLC",
+   "year": 2023,
+   "n": 33493,
+   "median_h": 1435.26,
+   "p90_h": 2734.35
+  },
+  {
+   "agency": "TLC",
+   "year": 2024,
+   "n": 34772,
+   "median_h": 1724.47,
+   "p90_h": 3981.48
+  },
+  {
+   "agency": "TLC",
+   "year": 2025,
+   "n": 29935,
+   "median_h": 1647.48,
+   "p90_h": 5847.09
+  }
+ ],
+ "agency_trend_2020_vs_2025": {
+  "DCWP": {
+   "median_2020": 28.18,
+   "median_2025": 99.16,
+   "change_pct": 251.9,
+   "n2020": 7058,
+   "n2025": 18264
+  },
+  "DEP": {
+   "median_2020": 16.97,
+   "median_2025": 21.55,
+   "change_pct": 27.0,
+   "n2020": 140403,
+   "n2025": 194536
+  },
+  "DHS": {
+   "median_2020": 1.83,
+   "median_2025": 8.05,
+   "change_pct": 339.9,
+   "n2020": 26468,
+   "n2025": 45442
+  },
+  "DOB": {
+   "median_2020": 171.67,
+   "median_2025": 277.18,
+   "change_pct": 61.5,
+   "n2020": 85811,
+   "n2025": 100129
+  },
+  "DOHMH": {
+   "median_2020": 0.0,
+   "median_2025": 24.14,
+   "change_pct": null,
+   "n2020": 34891,
+   "n2025": 79756
+  },
+  "DOT": {
+   "median_2020": 31.37,
+   "median_2025": 46.45,
+   "change_pct": 48.1,
+   "n2020": 189294,
+   "n2025": 205195
+  },
+  "DPR": {
+   "median_2020": 216.93,
+   "median_2025": 193.1,
+   "change_pct": -11.0,
+   "n2020": 110446,
+   "n2025": 93033
+  },
+  "DSNY": {
+   "median_2020": 59.67,
+   "median_2025": 32.72,
+   "change_pct": -45.2,
+   "n2020": 452962,
+   "n2025": 323611
+  },
+  "EDC": {
+   "median_2020": 563.17,
+   "median_2025": 7633.68,
+   "change_pct": 1255.5,
+   "n2020": 10323,
+   "n2025": 9474
+  },
+  "HPD": {
+   "median_2020": 113.09,
+   "median_2025": 79.19,
+   "change_pct": -30.0,
+   "n2020": 414397,
+   "n2025": 771459
+  },
+  "NYPD": {
+   "median_2020": 0.58,
+   "median_2025": 1.26,
+   "change_pct": 117.2,
+   "n2020": 1269124,
+   "n2025": 1717374
+  },
+  "TLC": {
+   "median_2020": 567.64,
+   "median_2025": 1647.48,
+   "change_pct": 190.2,
+   "n2020": 11271,
+   "n2025": 29935
+  }
+ },
+ "resolution_by_year": [
+  {
+   "year": 2020,
+   "n": 2838237,
+   "median_h": 7.01,
+   "p90_h": 359.19
+  },
+  {
+   "year": 2021,
+   "n": 3097573,
+   "median_h": 9.49,
+   "p90_h": 345.47
+  },
+  {
+   "year": 2022,
+   "n": 3051807,
+   "median_h": 5.87,
+   "p90_h": 474.11
+  },
+  {
+   "year": 2023,
+   "n": 3103885,
+   "median_h": 6.87,
+   "p90_h": 550.21
+  },
+  {
+   "year": 2024,
+   "n": 3371371,
+   "median_h": 7.88,
+   "p90_h": 498.48
+  },
+  {
+   "year": 2025,
+   "n": 3591065,
+   "median_h": 6.57,
+   "p90_h": 401.43
+  }
+ ],
+ "status_by_year": [
+  {
+   "year": 2020,
+   "status": "Closed",
+   "n": 2888604,
+   "share_pct": 98.18
+  },
+  {
+   "year": 2020,
+   "status": "In Progress",
+   "n": 27187,
+   "share_pct": 0.92
+  },
+  {
+   "year": 2020,
+   "status": "Pending",
+   "n": 22279,
+   "share_pct": 0.76
+  },
+  {
+   "year": 2020,
+   "status": "Assigned",
+   "n": 1920,
+   "share_pct": 0.07
+  },
+  {
+   "year": 2020,
+   "status": "Open",
+   "n": 1569,
+   "share_pct": 0.05
+  },
+  {
+   "year": 2020,
+   "status": "Started",
+   "n": 463,
+   "share_pct": 0.02
+  },
+  {
+   "year": 2020,
+   "status": "Cancel",
+   "n": 1,
+   "share_pct": 0.0
+  },
+  {
+   "year": 2020,
+   "status": "Unspecified",
+   "n": 1,
+   "share_pct": 0.0
+  },
+  {
+   "year": 2021,
+   "status": "Closed",
+   "n": 3177410,
+   "share_pct": 98.65
+  },
+  {
+   "year": 2021,
+   "status": "In Progress",
+   "n": 25016,
+   "share_pct": 0.78
+  },
+  {
+   "year": 2021,
+   "status": "Pending",
+   "n": 13981,
+   "share_pct": 0.43
+  },
+  {
+   "year": 2021,
+   "status": "Open",
+   "n": 2545,
+   "share_pct": 0.08
+  },
+  {
+   "year": 2021,
+   "status": "Assigned",
+   "n": 1298,
+   "share_pct": 0.04
+  },
+  {
+   "year": 2021,
+   "status": "Started",
+   "n": 538,
+   "share_pct": 0.02
+  },
+  {
+   "year": 2021,
+   "status": "Unspecified",
+   "n": 94,
+   "share_pct": 0.0
+  },
+  {
+   "year": 2022,
+   "status": "Closed",
+   "n": 3134968,
+   "share_pct": 98.9
+  },
+  {
+   "year": 2022,
+   "status": "In Progress",
+   "n": 19093,
+   "share_pct": 0.6
+  },
+  {
+   "year": 2022,
+   "status": "Pending",
+   "n": 9544,
+   "share_pct": 0.3
+  },
+  {
+   "year": 2022,
+   "status": "Assigned",
+   "n": 2503,
+   "share_pct": 0.08
+  },
+  {
+   "year": 2022,
+   "status": "Open",
+   "n": 2444,
+   "share_pct": 0.08
+  },
+  {
+   "year": 2022,
+   "status": "Unspecified",
+   "n": 965,
+   "share_pct": 0.03
+  },
+  {
+   "year": 2022,
+   "status": "Started",
+   "n": 443,
+   "share_pct": 0.01
+  },
+  {
+   "year": 2023,
+   "status": "Closed",
+   "n": 3178245,
+   "share_pct": 98.56
+  },
+  {
+   "year": 2023,
+   "status": "In Progress",
+   "n": 36310,
+   "share_pct": 1.13
+  },
+  {
+   "year": 2023,
+   "status": "Pending",
+   "n": 4803,
+   "share_pct": 0.15
+  },
+  {
+   "year": 2023,
+   "status": "Open",
+   "n": 2068,
+   "share_pct": 0.06
+  },
+  {
+   "year": 2023,
+   "status": "Assigned",
+   "n": 1440,
+   "share_pct": 0.04
+  },
+  {
+   "year": 2023,
+   "status": "Unspecified",
+   "n": 1414,
+   "share_pct": 0.04
+  },
+  {
+   "year": 2023,
+   "status": "Started",
+   "n": 443,
+   "share_pct": 0.01
+  },
+  {
+   "year": 2024,
+   "status": "Closed",
+   "n": 3419179,
+   "share_pct": 98.89
+  },
+  {
+   "year": 2024,
+   "status": "In Progress",
+   "n": 27029,
+   "share_pct": 0.78
+  },
+  {
+   "year": 2024,
+   "status": "Open",
+   "n": 5214,
+   "share_pct": 0.15
+  },
+  {
+   "year": 2024,
+   "status": "Pending",
+   "n": 3673,
+   "share_pct": 0.11
+  },
+  {
+   "year": 2024,
+   "status": "Assigned",
+   "n": 2146,
+   "share_pct": 0.06
+  },
+  {
+   "year": 2024,
+   "status": "Started",
+   "n": 257,
+   "share_pct": 0.01
+  },
+  {
+   "year": 2024,
+   "status": "Unspecified",
+   "n": 99,
+   "share_pct": 0.0
+  },
+  {
+   "year": 2025,
+   "status": "Closed",
+   "n": 3605454,
+   "share_pct": 98.62
+  },
+  {
+   "year": 2025,
+   "status": "In Progress",
+   "n": 37524,
+   "share_pct": 1.03
+  },
+  {
+   "year": 2025,
+   "status": "Open",
+   "n": 4853,
+   "share_pct": 0.13
+  },
+  {
+   "year": 2025,
+   "status": "Pending",
+   "n": 4318,
+   "share_pct": 0.12
+  },
+  {
+   "year": 2025,
+   "status": "Assigned",
+   "n": 2845,
+   "share_pct": 0.08
+  },
+  {
+   "year": 2025,
+   "status": "Started",
+   "n": 596,
+   "share_pct": 0.02
+  },
+  {
+   "year": 2025,
+   "status": "Unspecified",
+   "n": 171,
+   "share_pct": 0.0
+  }
+ ],
+ "open_share_by_year": [
+  {
+   "year": 2020,
+   "total": 2942024,
+   "not_closed": 53420,
+   "open_pct": 1.816
+  },
+  {
+   "year": 2021,
+   "total": 3220882,
+   "not_closed": 43472,
+   "open_pct": 1.35
+  },
+  {
+   "year": 2022,
+   "total": 3169960,
+   "not_closed": 34992,
+   "open_pct": 1.104
+  },
+  {
+   "year": 2023,
+   "total": 3224723,
+   "not_closed": 46478,
+   "open_pct": 1.441
+  },
+  {
+   "year": 2024,
+   "total": 3457597,
+   "not_closed": 38418,
+   "open_pct": 1.111
+  },
+  {
+   "year": 2025,
+   "total": 3655761,
+   "not_closed": 50307,
+   "open_pct": 1.376
+  }
+ ],
+ "open_age": {
+  "n_open": 267087,
+  "median_age_days": 1066.0,
+  "p90_age_days": 1975.0,
+  "max_age_days": 2191,
+  "over_1y": 216737,
+  "over_2y": 178362
+ },
+ "open_by_status": [
+  {
+   "status": "In Progress",
+   "n": 172159,
+   "median_age_days": 896.0
+  },
+  {
+   "status": "Pending",
+   "n": 58598,
+   "median_age_days": 1666.0
+  },
+  {
+   "status": "Open",
+   "n": 18693,
+   "median_age_days": 593.0
+  },
+  {
+   "status": "Assigned",
+   "n": 12152,
+   "median_age_days": 995.0
+  },
+  {
+   "status": "Unspecified",
+   "n": 2744,
+   "median_age_days": 968.0
+  },
+  {
+   "status": "Started",
+   "n": 2740,
+   "median_age_days": 1155.5
+  },
+  {
+   "status": "Cancel",
+   "n": 1,
+   "median_age_days": 2171.0
+  }
+ ],
+ "open_by_agency": [
+  {
+   "agency": "DPR",
+   "n": 74125,
+   "median_age_days": 978.0
+  },
+  {
+   "agency": "DOT",
+   "n": 62830,
+   "median_age_days": 1594.0
+  },
+  {
+   "agency": "EDC",
+   "n": 29493,
+   "median_age_days": 750.0
+  },
+  {
+   "agency": "TLC",
+   "n": 27559,
+   "median_age_days": 1384.0
+  },
+  {
+   "agency": "DOHMH",
+   "n": 19939,
+   "median_age_days": 1281.0
+  },
+  {
+   "agency": "DSNY",
+   "n": 16938,
+   "median_age_days": 1224.0
+  },
+  {
+   "agency": "HPD",
+   "n": 12451,
+   "median_age_days": 530.0
+  },
+  {
+   "agency": "DEP",
+   "n": 9654,
+   "median_age_days": 554.0
+  },
+  {
+   "agency": "DOB",
+   "n": 8059,
+   "median_age_days": 890.0
+  },
+  {
+   "agency": "DCWP",
+   "n": 3638,
+   "median_age_days": 901.0
+  },
+  {
+   "agency": "DHS",
+   "n": 973,
+   "median_age_days": 1614.0
+  },
+  {
+   "agency": "OSE",
+   "n": 967,
+   "median_age_days": 1535.0
+  },
+  {
+   "agency": "NYPD",
+   "n": 428,
+   "median_age_days": 477.5
+  },
+  {
+   "agency": "OTI",
+   "n": 32,
+   "median_age_days": 626.0
+  },
+  {
+   "agency": "3-1-1",
+   "n": 1,
+   "median_age_days": 578.0
+  }
+ ],
+ "open_by_year_created": {
+  "2020": 53420,
+  "2021": 43472,
+  "2022": 34992,
+  "2023": 46478,
+  "2024": 38418,
+  "2025": 50307
+ },
+ "zero_duration_by_agency": [
+  {
+   "agency": "DOHMH",
+   "n_valid_closed": 461421,
+   "n_zero": 164594.0,
+   "zero_pct": 35.67
+  },
+  {
+   "agency": "DOB",
+   "n_valid_closed": 565502,
+   "n_zero": 68410.0,
+   "zero_pct": 12.1
+  },
+  {
+   "agency": "DOT",
+   "n_valid_closed": 1224937,
+   "n_zero": 120009.0,
+   "zero_pct": 9.8
+  },
+  {
+   "agency": "DEP",
+   "n_valid_closed": 1023888,
+   "n_zero": 70452.0,
+   "zero_pct": 6.88
+  },
+  {
+   "agency": "DSNY",
+   "n_valid_closed": 2233262,
+   "n_zero": 14000.0,
+   "zero_pct": 0.63
+  },
+  {
+   "agency": "DPR",
+   "n_valid_closed": 673024,
+   "n_zero": 2754.0,
+   "zero_pct": 0.41
+  },
+  {
+   "agency": "HPD",
+   "n_valid_closed": 3829564,
+   "n_zero": 4637.0,
+   "zero_pct": 0.12
+  },
+  {
+   "agency": "EDC",
+   "n_valid_closed": 141366,
+   "n_zero": 51.0,
+   "zero_pct": 0.04
+  },
+  {
+   "agency": "TLC",
+   "n_valid_closed": 147601,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DOITT",
+   "n_valid_closed": 669,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DFTA",
+   "n_valid_closed": 2605,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DOE",
+   "n_valid_closed": 8117,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "OSE",
+   "n_valid_closed": 69988,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DCA",
+   "n_valid_closed": 27905,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DCWP",
+   "n_valid_closed": 106462,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "OOS",
+   "n_valid_closed": 1111,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "NYPD",
+   "n_valid_closed": 8622604,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "DHS",
+   "n_valid_closed": 208206,
+   "n_zero": 1.0,
+   "zero_pct": 0.0
+  },
+  {
+   "agency": "OTI",
+   "n_valid_closed": 687,
+   "n_zero": 0.0,
+   "zero_pct": 0.0
+  }
+ ],
+ "zero_duration_overall": {
+  "n_zero": 444908,
+  "n_valid_closed": 19348919,
+  "zero_pct": 2.3
+ },
+ "repeat_preview": {
+  "rows_with_key": 18850872,
+  "key_coverage_pct": 95.83,
+  "distinct_locations": 989033,
+  "locations_5plus": 479522,
+  "requests_in_5plus": 17860860,
+  "share_of_all_requests_pct": 90.8,
+  "share_of_keyed_requests_pct": 94.75
+ }
+}

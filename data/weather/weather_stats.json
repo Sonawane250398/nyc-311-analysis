@@ -1,0 +1,27 @@
+{
+  "station": "USW00094728 (Central Park, NY)",
+  "source": "AWS S3 GHCN open data (previously downloaded, reused)",
+  "raw_file": "/home/hatch/workspace/nyc311-project/data/weather/USW00094728_aws.csv",
+  "raw_bytes": 16288361,
+  "qflag_rows_dropped_all_years": 83,
+  "window": "2020-01-01..2025-12-31",
+  "window_days": 2192,
+  "coverage_counts": {
+    "tmax_c": 2192,
+    "tmin_c": 2192,
+    "tavg_c": 2192,
+    "prcp_mm": 2192,
+    "snow_mm": 2192,
+    "snwd_mm": 2191
+  },
+  "coverage_pct": {
+    "tmax_c": 100.0,
+    "tmin_c": 100.0,
+    "tavg_c": 100.0,
+    "prcp_mm": 100.0,
+    "snow_mm": 100.0,
+    "snwd_mm": 99.95
+  },
+  "date_min": "1869-01-01",
+  "date_max": "2026-12-11"
+}

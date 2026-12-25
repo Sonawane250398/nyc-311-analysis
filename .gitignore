@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+data/raw/
+data/parquet/
+data/weather/USW00094728_aws.csv

@@ -1,0 +1,44 @@
+year,status,n,share_pct
+2020,Closed,2888604,98.18
+2020,In Progress,27187,0.92
+2020,Pending,22279,0.76
+2020,Assigned,1920,0.07
+2020,Open,1569,0.05
+2020,Started,463,0.02
+2020,Cancel,1,0.0
+2020,Unspecified,1,0.0
+2021,Closed,3177410,98.65
+2021,In Progress,25016,0.78
+2021,Pending,13981,0.43
+2021,Open,2545,0.08
+2021,Assigned,1298,0.04
+2021,Started,538,0.02
+2021,Unspecified,94,0.0
+2022,Closed,3134968,98.9
+2022,In Progress,19093,0.6
+2022,Pending,9544,0.3
+2022,Assigned,2503,0.08
+2022,Open,2444,0.08
+2022,Unspecified,965,0.03
+2022,Started,443,0.01
+2023,Closed,3178245,98.56
+2023,In Progress,36310,1.13
+2023,Pending,4803,0.15
+2023,Open,2068,0.06
+2023,Assigned,1440,0.04
+2023,Unspecified,1414,0.04
+2023,Started,443,0.01
+2024,Closed,3419179,98.89
+2024,In Progress,27029,0.78
+2024,Open,5214,0.15
+2024,Pending,3673,0.11
+2024,Assigned,2146,0.06
+2024,Started,257,0.01
+2024,Unspecified,99,0.0
+2025,Closed,3605454,98.62
+2025,In Progress,37524,1.03
+2025,Open,4853,0.13
+2025,Pending,4318,0.12
+2025,Assigned,2845,0.08
+2025,Started,596,0.02
+2025,Unspecified,171,0.0

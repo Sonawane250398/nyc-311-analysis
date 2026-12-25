@@ -1,0 +1,1949 @@
+{
+  "meta": {
+    "floor": {
+      "median_daily_min": 20,
+      "total_2025_min": 1000
+    },
+    "n_series": 71,
+    "segments_selected": [
+      {
+        "segment_type": "complaint_type",
+        "segment": "APPLIANCE",
+        "median_daily": 56.0,
+        "total_2025": 22502.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Abandoned Vehicle",
+        "median_daily": 160.0,
+        "total_2025": 67903.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Air Quality",
+        "median_daily": 25.0,
+        "total_2025": 9810.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Animal-Abuse",
+        "median_daily": 21.0,
+        "total_2025": 10529.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Blocked Driveway",
+        "median_daily": 435.0,
+        "total_2025": 172723.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Building/Use",
+        "median_daily": 51.0,
+        "total_2025": 20758.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Consumer Complaint",
+        "median_daily": 55.0,
+        "total_2025": 18278.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "DOOR/WINDOW",
+        "median_daily": 113.0,
+        "total_2025": 45470.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Damaged Tree",
+        "median_daily": 57.0,
+        "total_2025": 30089.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Dead Animal",
+        "median_daily": 22.0,
+        "total_2025": 10711.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Dead/Dying Tree",
+        "median_daily": 22.0,
+        "total_2025": 10473.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Derelict Vehicles",
+        "median_daily": 125.0,
+        "total_2025": 43229.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Dirty Condition",
+        "median_daily": 113.0,
+        "total_2025": 61047.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Drug Activity",
+        "median_daily": 23.0,
+        "total_2025": 27964.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "ELECTRIC",
+        "median_daily": 70.0,
+        "total_2025": 30600.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Elevator",
+        "median_daily": 45.0,
+        "total_2025": 21424.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Encampment",
+        "median_daily": 92.0,
+        "total_2025": 47998.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "FLOORING/STAIRS",
+        "median_daily": 68.0,
+        "total_2025": 26604.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Food Establishment",
+        "median_daily": 29.0,
+        "total_2025": 12934.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "For Hire Vehicle Complaint",
+        "median_daily": 35.0,
+        "total_2025": 18258.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "GENERAL",
+        "median_daily": 78.0,
+        "total_2025": 33187.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "General Construction/Plumbing",
+        "median_daily": 107.0,
+        "total_2025": 35150.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Graffiti",
+        "median_daily": 27.0,
+        "total_2025": 19225.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "HEAT/HOT WATER",
+        "median_daily": 401.0,
+        "total_2025": 315948.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Homeless Person Assistance",
+        "median_daily": 94.5,
+        "total_2025": 37171.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Illegal Dumping",
+        "median_daily": 73.0,
+        "total_2025": 39002.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Illegal Parking",
+        "median_daily": 1179.0,
+        "total_2025": 577257.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Lead",
+        "median_daily": 25.0,
+        "total_2025": 18497.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Maintenance or Facility",
+        "median_daily": 45.0,
+        "total_2025": 24052.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Missed Collection",
+        "median_daily": 100.0,
+        "total_2025": 42977.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise",
+        "median_daily": 137.0,
+        "total_2025": 55741.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise - Commercial",
+        "median_daily": 131.0,
+        "total_2025": 63958.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise - Helicopter",
+        "median_daily": 61.0,
+        "total_2025": 20554.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise - Residential",
+        "median_daily": 775.0,
+        "total_2025": 463349.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise - Street/Sidewalk",
+        "median_daily": 339.5,
+        "total_2025": 173049.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Noise - Vehicle",
+        "median_daily": 131.0,
+        "total_2025": 43223.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Non-Emergency Police Matter",
+        "median_daily": 55.0,
+        "total_2025": 24710.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Obstruction",
+        "median_daily": 29.0,
+        "total_2025": 19836.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Overgrown Tree/Branches",
+        "median_daily": 38.0,
+        "total_2025": 19090.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "PAINT/PLASTER",
+        "median_daily": 153.0,
+        "total_2025": 59248.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "PLUMBING",
+        "median_daily": 158.0,
+        "total_2025": 69555.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Residential Disposal Complaint",
+        "median_daily": 22.5,
+        "total_2025": 16392.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Rodent",
+        "median_daily": 98.0,
+        "total_2025": 31312.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Root/Sewer/Sidewalk Condition",
+        "median_daily": 24.5,
+        "total_2025": 10446.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "SAFETY",
+        "median_daily": 28.0,
+        "total_2025": 12755.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Sewer",
+        "median_daily": 60.0,
+        "total_2025": 25522.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Sidewalk Condition",
+        "median_daily": 68.0,
+        "total_2025": 25807.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Street Condition",
+        "median_daily": 181.5,
+        "total_2025": 70330.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Street Light Condition",
+        "median_daily": 107.0,
+        "total_2025": 33835.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Traffic Signal Condition",
+        "median_daily": 101.0,
+        "total_2025": 47998.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "UNSANITARY CONDITION",
+        "median_daily": 271.0,
+        "total_2025": 117759.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "WATER LEAK",
+        "median_daily": 94.0,
+        "total_2025": 38400.0
+      },
+      {
+        "segment_type": "complaint_type",
+        "segment": "Water System",
+        "median_daily": 133.0,
+        "total_2025": 76692.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DCWP",
+        "median_daily": 52.0,
+        "total_2025": 18278.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DEP",
+        "median_daily": 448.0,
+        "total_2025": 197806.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DHS",
+        "median_daily": 113.0,
+        "total_2025": 51449.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DOB",
+        "median_daily": 277.0,
+        "total_2025": 103069.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DOHMH",
+        "median_daily": 217.0,
+        "total_2025": 83396.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DOT",
+        "median_daily": 623.0,
+        "total_2025": 212103.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DPR",
+        "median_daily": 288.0,
+        "total_2025": 110855.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "DSNY",
+        "median_daily": 939.5,
+        "total_2025": 326780.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "EDC",
+        "median_daily": 61.0,
+        "total_2025": 20554.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "HPD",
+        "median_daily": 1572.0,
+        "total_2025": 774590.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "NYPD",
+        "median_daily": 3666.5,
+        "total_2025": 1717594.0
+      },
+      {
+        "segment_type": "agency",
+        "segment": "TLC",
+        "median_daily": 78.0,
+        "total_2025": 36225.0
+      },
+      {
+        "segment_type": "borough",
+        "segment": "BRONX",
+        "median_daily": 1784.0,
+        "total_2025": 836872.0
+      },
+      {
+        "segment_type": "borough",
+        "segment": "BROOKLYN",
+        "median_daily": 2694.5,
+        "total_2025": 1078420.0
+      },
+      {
+        "segment_type": "borough",
+        "segment": "MANHATTAN",
+        "median_daily": 1834.0,
+        "total_2025": 725223.0
+      },
+      {
+        "segment_type": "borough",
+        "segment": "QUEENS",
+        "median_daily": 2145.0,
+        "total_2025": 878290.0
+      },
+      {
+        "segment_type": "borough",
+        "segment": "STATEN ISLAND",
+        "median_daily": 368.0,
+        "total_2025": 134348.0
+      }
+    ],
+    "training_window": "2021-01-01..origin (2020 excluded: COVID)",
+    "backtest": "rolling origin, weekly origins from 2024-12-31, horizon 7 days, recursive features, observed weather",
+    "forward_weather": "2021-2025 mean weather for the same month-day (climatology); no weather forecast used",
+    "lgb_params": {
+      "objective": "regression",
+      "n_estimators": 400,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbose": -1
+    },
+    "citywide_feature_importance_gain": {
+      "lag1": 15399876876.101562,
+      "lag7": 1829394492.7949219,
+      "lag14": 2936759562.419922,
+      "lag28": 1051368225.890625,
+      "roll7": 2298055472.5976562,
+      "roll28": 1215660798.4121094,
+      "dow": 2616202845.6015625,
+      "month": 209022795.203125,
+      "weekofyear": 426744946.5,
+      "doy": 1073884107.609375,
+      "weekend": 39553790.203125,
+      "trend": 1661139597.7070312,
+      "is_holiday": 527896228.90234375,
+      "hol_before": 24170442.0,
+      "hol_after": 66100022.0,
+      "tmax_c": 1170231587.0136719,
+      "tmin_c": 1025911490.3925781,
+      "tavg_c": 1376774746.59375,
+      "prcp_mm": 1586371771.3085938,
+      "snow_mm": 67231770.8984375,
+      "snwd_mm": 14834404.90625
+    },
+    "citywide_top_miss_days": [
+      {
+        "date": "2025-01-26",
+        "actual": 7819,
+        "model_pred": 12021.1,
+        "abs_pct_err": 53.7,
+        "dow": "Sun",
+        "is_holiday": false,
+        "tmax_c": 6.1,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0
+      },
+      {
+        "date": "2025-01-18",
+        "actual": 7908,
+        "model_pred": 12026.7,
+        "abs_pct_err": 52.1,
+        "dow": "Sat",
+        "is_holiday": false,
+        "tmax_c": 7.8,
+        "prcp_mm": 2.3,
+        "snow_mm": 0.0
+      },
+      {
+        "date": "2025-01-19",
+        "actual": 7770,
+        "model_pred": 11405.4,
+        "abs_pct_err": 46.8,
+        "dow": "Sun",
+        "is_holiday": false,
+        "tmax_c": 5.0,
+        "prcp_mm": 6.6,
+        "snow_mm": 41.0
+      },
+      {
+        "date": "2025-01-14",
+        "actual": 10084,
+        "model_pred": 13935.2,
+        "abs_pct_err": 38.2,
+        "dow": "Tue",
+        "is_holiday": false,
+        "tmax_c": 1.7,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0
+      },
+      {
+        "date": "2025-10-29",
+        "actual": 8581,
+        "model_pred": 11599.7,
+        "abs_pct_err": 35.2,
+        "dow": "Wed",
+        "is_holiday": false,
+        "tmax_c": 13.3,
+        "prcp_mm": 0.5,
+        "snow_mm": 0.0
+      }
+    ],
+    "runtime_sec": 1928.8
+  },
+  "results": {
+    "agency:DCWP": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 11.049,
+        "mape": 23.51
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.005,
+        "mape": 28.36
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.064,
+        "mape": 17.05
+      }
+    },
+    "agency:DEP": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 143.011,
+        "mape": 22.15
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 141.189,
+        "mape": 23.46
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 123.511,
+        "mape": 20.72
+      }
+    },
+    "agency:DHS": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 25.101,
+        "mape": 21.3
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 25.584,
+        "mape": 22.16
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 16.389,
+        "mape": 13.59
+      }
+    },
+    "agency:DOB": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 54.773,
+        "mape": 22.0
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 47.044,
+        "mape": 19.69
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 55.462,
+        "mape": 27.37
+      }
+    },
+    "agency:DOHMH": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 30.205,
+        "mape": 14.75
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 32.8,
+        "mape": 16.2
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.388,
+        "mape": 10.22
+      }
+    },
+    "agency:DOT": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 88.57,
+        "mape": 16.66
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 92.784,
+        "mape": 17.01
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 66.145,
+        "mape": 11.95
+      }
+    },
+    "agency:DPR": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 81.521,
+        "mape": 30.17
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 116.263,
+        "mape": 42.64
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 62.48,
+        "mape": 23.25
+      }
+    },
+    "agency:DSNY": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 171.077,
+        "mape": 21.22
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 148.145,
+        "mape": 16.4
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 125.82,
+        "mape": 14.86
+      }
+    },
+    "agency:EDC": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 37.441,
+        "mape": 326.11
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 50.923,
+        "mape": 396.18
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 28.209,
+        "mape": 190.03
+      }
+    },
+    "agency:HPD": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 534.827,
+        "mape": 23.18
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 572.118,
+        "mape": 25.41
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 282.177,
+        "mape": 12.98
+      }
+    },
+    "agency:NYPD": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 647.334,
+        "mape": 13.92
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 889.115,
+        "mape": 17.86
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 598.902,
+        "mape": 13.47
+      }
+    },
+    "agency:TLC": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 27.101,
+        "mape": 29.07
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 29.334,
+        "mape": 30.5
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.862,
+        "mape": 21.92
+      }
+    },
+    "borough:BRONX": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 555.085,
+        "mape": 22.69
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 632.789,
+        "mape": 22.56
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 706.949,
+        "mape": 31.08
+      }
+    },
+    "borough:BROOKLYN": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 281.937,
+        "mape": 9.57
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 285.233,
+        "mape": 9.54
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 189.252,
+        "mape": 6.4
+      }
+    },
+    "borough:MANHATTAN": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 207.222,
+        "mape": 10.57
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 197.51,
+        "mape": 10.04
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 140.781,
+        "mape": 7.1
+      }
+    },
+    "borough:QUEENS": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 204.748,
+        "mape": 8.58
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 249.781,
+        "mape": 10.12
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 141.109,
+        "mape": 5.85
+      }
+    },
+    "borough:STATEN ISLAND": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 50.411,
+        "mape": 13.81
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 59.378,
+        "mape": 15.72
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 41.004,
+        "mape": 10.82
+      }
+    },
+    "citywide": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 1023.732,
+        "mape": 10.07
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 1099.603,
+        "mape": 10.53
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 814.815,
+        "mape": 8.11
+      }
+    },
+    "complaint_type:APPLIANCE": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.674,
+        "mape": 26.28
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 14.83,
+        "mape": 28.63
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.353,
+        "mape": 20.0
+      }
+    },
+    "complaint_type:Abandoned Vehicle": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 30.392,
+        "mape": 19.37
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 30.367,
+        "mape": 18.93
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.116,
+        "mape": 11.64
+      }
+    },
+    "complaint_type:Air Quality": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.901,
+        "mape": 44.26
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.288,
+        "mape": 44.07
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 7.111,
+        "mape": 33.42
+      }
+    },
+    "complaint_type:Animal-Abuse": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 7.929,
+        "mape": 28.89
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.479,
+        "mape": 29.92
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 6.144,
+        "mape": 22.83
+      }
+    },
+    "complaint_type:Blocked Driveway": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 43.205,
+        "mape": 9.22
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 39.51,
+        "mape": 8.35
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 31.946,
+        "mape": 6.81
+      }
+    },
+    "complaint_type:Building/Use": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 17.529,
+        "mape": 33.97
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 18.521,
+        "mape": 36.8
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 14.649,
+        "mape": 28.18
+      }
+    },
+    "complaint_type:Consumer Complaint": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 11.049,
+        "mape": 23.51
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.005,
+        "mape": 28.36
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.064,
+        "mape": 17.05
+      }
+    },
+    "complaint_type:DOOR/WINDOW": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 25.427,
+        "mape": 23.06
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 25.258,
+        "mape": 22.76
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 15.813,
+        "mape": 14.36
+      }
+    },
+    "complaint_type:Damaged Tree": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 48.227,
+        "mape": 63.15
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 53.296,
+        "mape": 68.96
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 39.568,
+        "mape": 53.34
+      }
+    },
+    "complaint_type:Dead Animal": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.211,
+        "mape": 52.7
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.403,
+        "mape": 45.04
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 6.827,
+        "mape": 31.36
+      }
+    },
+    "complaint_type:Dead/Dying Tree": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.737,
+        "mape": 48.61
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.405,
+        "mape": 42.12
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 7.083,
+        "mape": 36.88
+      }
+    },
+    "complaint_type:Derelict Vehicles": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.496,
+        "mape": 20.41
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 24.595,
+        "mape": 24.4
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.239,
+        "mape": 12.95
+      }
+    },
+    "complaint_type:Dirty Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 32.573,
+        "mape": 22.75
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 32.997,
+        "mape": 22.47
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.794,
+        "mape": 13.65
+      }
+    },
+    "complaint_type:Drug Activity": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 31.847,
+        "mape": 55.28
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 42.677,
+        "mape": 89.52
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 26.247,
+        "mape": 46.8
+      }
+    },
+    "complaint_type:ELECTRIC": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.334,
+        "mape": 26.55
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.734,
+        "mape": 24.54
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.209,
+        "mape": 17.24
+      }
+    },
+    "complaint_type:Elevator": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 14.849,
+        "mape": 32.19
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.959,
+        "mape": 30.08
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 11.595,
+        "mape": 25.63
+      }
+    },
+    "complaint_type:Encampment": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 26.54,
+        "mape": 21.96
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 29.66,
+        "mape": 23.71
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.669,
+        "mape": 16.15
+      }
+    },
+    "complaint_type:FLOORING/STAIRS": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 15.852,
+        "mape": 27.97
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 17.145,
+        "mape": 28.38
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.964,
+        "mape": 18.14
+      }
+    },
+    "complaint_type:Food Establishment": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.833,
+        "mape": 27.12
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.614,
+        "mape": 25.51
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 6.89,
+        "mape": 21.12
+      }
+    },
+    "complaint_type:For Hire Vehicle Complaint": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.921,
+        "mape": 53.47
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 27.759,
+        "mape": 64.33
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 16.661,
+        "mape": 40.55
+      }
+    },
+    "complaint_type:GENERAL": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 17.726,
+        "mape": 21.96
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 18.849,
+        "mape": 23.32
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.102,
+        "mape": 16.17
+      }
+    },
+    "complaint_type:General Construction/Plumbing": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 17.534,
+        "mape": 25.26
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.381,
+        "mape": 28.0
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.227,
+        "mape": 19.61
+      }
+    },
+    "complaint_type:Graffiti": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 28.534,
+        "mape": 73.62
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 31.649,
+        "mape": 84.34
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 23.552,
+        "mape": 64.55
+      }
+    },
+    "complaint_type:HEAT/HOT WATER": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 399.178,
+        "mape": 42.39
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 416.753,
+        "mape": 42.71
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 165.613,
+        "mape": 18.24
+      }
+    },
+    "complaint_type:Homeless Person Assistance": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.345,
+        "mape": 26.81
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.156,
+        "mape": 28.37
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.351,
+        "mape": 16.45
+      }
+    },
+    "complaint_type:Illegal Dumping": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.301,
+        "mape": 22.59
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.364,
+        "mape": 23.78
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 14.251,
+        "mape": 15.2
+      }
+    },
+    "complaint_type:Illegal Parking": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 142.46,
+        "mape": 9.47
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 234.767,
+        "mape": 14.65
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 102.779,
+        "mape": 6.73
+      }
+    },
+    "complaint_type:Lead": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.43,
+        "mape": 41.46
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 51.047,
+        "mape": 92.61
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 39.883,
+        "mape": 71.79
+      }
+    },
+    "complaint_type:Maintenance or Facility": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.663,
+        "mape": 39.33
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.578,
+        "mape": 39.47
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 11.87,
+        "mape": 23.57
+      }
+    },
+    "complaint_type:Missed Collection": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 55,
+        "mae": 57.532,
+        "mape": 205.98
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 55,
+        "mae": 44.101,
+        "mape": 83.21
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 55,
+        "mae": 32.536,
+        "mape": 115.03
+      }
+    },
+    "complaint_type:Noise": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 28.893,
+        "mape": 20.68
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 28.241,
+        "mape": 19.41
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 17.861,
+        "mape": 12.56
+      }
+    },
+    "complaint_type:Noise - Commercial": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 33.115,
+        "mape": 21.11
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 39.184,
+        "mape": 24.1
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 24.971,
+        "mape": 16.11
+      }
+    },
+    "complaint_type:Noise - Helicopter": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 37.441,
+        "mape": 326.11
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 50.923,
+        "mape": 396.18
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 4,
+        "mae": 28.209,
+        "mape": 190.03
+      }
+    },
+    "complaint_type:Noise - Residential": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 446.148,
+        "mape": 35.44
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 533.603,
+        "mape": 33.1
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 442.675,
+        "mape": 38.56
+      }
+    },
+    "complaint_type:Noise - Street/Sidewalk": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 151.43,
+        "mape": 40.04
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 153.164,
+        "mape": 39.09
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 72.388,
+        "mape": 17.39
+      }
+    },
+    "complaint_type:Noise - Vehicle": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 29.285,
+        "mape": 25.74
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 37.666,
+        "mape": 36.43
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 19.194,
+        "mape": 17.88
+      }
+    },
+    "complaint_type:Non-Emergency Police Matter": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.907,
+        "mape": 20.13
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.603,
+        "mape": 20.74
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.453,
+        "mape": 15.97
+      }
+    },
+    "complaint_type:Obstruction": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.025,
+        "mape": 26.85
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.836,
+        "mape": 29.17
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.655,
+        "mape": 20.64
+      }
+    },
+    "complaint_type:Overgrown Tree/Branches": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 15.088,
+        "mape": 39.15
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 18.934,
+        "mape": 46.79
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 11.985,
+        "mape": 35.56
+      }
+    },
+    "complaint_type:PAINT/PLASTER": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 29.838,
+        "mape": 22.59
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 36.142,
+        "mape": 26.99
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.112,
+        "mape": 14.52
+      }
+    },
+    "complaint_type:PLUMBING": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 40.69,
+        "mape": 22.02
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 40.351,
+        "mape": 21.88
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 29.605,
+        "mape": 16.89
+      }
+    },
+    "complaint_type:Residential Disposal Complaint": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.707,
+        "mape": 29.19
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 18.055,
+        "mape": 37.52
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.273,
+        "mape": 28.84
+      }
+    },
+    "complaint_type:Rodent": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 16.164,
+        "mape": 22.47
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 27.175,
+        "mape": 43.05
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 12.484,
+        "mape": 18.07
+      }
+    },
+    "complaint_type:Root/Sewer/Sidewalk Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 8.047,
+        "mape": 37.97
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 7.416,
+        "mape": 33.59
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 6.0,
+        "mape": 29.13
+      }
+    },
+    "complaint_type:SAFETY": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 9.953,
+        "mape": 34.92
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.879,
+        "mape": 37.67
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 7.335,
+        "mape": 27.02
+      }
+    },
+    "complaint_type:Sewer": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 40.247,
+        "mape": 49.38
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 35.836,
+        "mape": 50.89
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 28.415,
+        "mape": 38.61
+      }
+    },
+    "complaint_type:Sidewalk Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 16.444,
+        "mape": 31.35
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 13.918,
+        "mape": 23.8
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 10.291,
+        "mape": 18.19
+      }
+    },
+    "complaint_type:Street Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 36.679,
+        "mape": 21.89
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 36.745,
+        "mape": 21.31
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 26.632,
+        "mape": 15.43
+      }
+    },
+    "complaint_type:Street Light Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 20.186,
+        "mape": 24.71
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 21.737,
+        "mape": 24.9
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 15.196,
+        "mape": 17.92
+      }
+    },
+    "complaint_type:Traffic Signal Condition": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 51.499,
+        "mape": 37.95
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 50.318,
+        "mape": 36.16
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 35.449,
+        "mape": 25.92
+      }
+    },
+    "complaint_type:UNSANITARY CONDITION": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 50.359,
+        "mape": 17.61
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 54.047,
+        "mape": 18.91
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 34.786,
+        "mape": 11.83
+      }
+    },
+    "complaint_type:WATER LEAK": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 27.923,
+        "mape": 26.9
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 39.178,
+        "mape": 40.25
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 15.457,
+        "mape": 15.56
+      }
+    },
+    "complaint_type:Water System": {
+      "baseline_lag7": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 112.46,
+        "mape": 42.9
+      },
+      "baseline_lag364": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 96.803,
+        "mape": 42.53
+      },
+      "model": {
+        "n_days": 365,
+        "n_zero_actual_days": 0,
+        "mae": 89.425,
+        "mape": 40.19
+      }
+    }
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "coverage": {
+    "total": 19670947,
+    "n_bbl": 17399468,
+    "n_addr": 1451404,
+    "n_none": 820075,
+    "n_keyed": 18850872
+  },
+  "headline": {
+    "n_keyed": 18850872,
+    "repeats30": 9603748,
+    "repeats90": 11192734,
+    "initials30": 9247124,
+    "initials90": 7658138
+  },
+  "overall_gap_days": {
+    "median_gap30": 1.042,
+    "median_gap90": 2.081,
+    "rep30_within_1d_pct": 48.62,
+    "rep30_within_7d_pct": 75.93,
+    "rep90_within_1d_pct": 41.72
+  },
+  "location_stats": {
+    "n_locations": 988463,
+    "n_locations_with_repeat30": 457768,
+    "keyed_requests": 18850872,
+    "median_requests_per_location": 4.0
+  },
+  "concentration": {
+    "n_repeat_locations": 457768,
+    "total_repeats30": 9603748,
+    "repeats_in_top1pct": 4146549,
+    "top1pct_location_count": 4578
+  },
+  "repeat_after_closure": {
+    "repeats30": 9603748,
+    "rac_n": 5666572,
+    "prior_closed_after_or_missing": 3856817,
+    "prior_not_closed": 80359,
+    "median_closure_gap_days": 2.97
+  },
+  "top_types_by_volume": [
+    {
+      "grp": "Illegal Parking",
+      "n_keyed": 2476796,
+      "repeats30": 1509583.0,
+      "repeats90": 1749290.0,
+      "repeat_rate30_pct": 60.95,
+      "repeat_rate90_pct": 70.63
+    },
+    {
+      "grp": "Noise - Residential",
+      "n_keyed": 2287089,
+      "repeats30": 1697473.0,
+      "repeats90": 1843876.0,
+      "repeat_rate30_pct": 74.22,
+      "repeat_rate90_pct": 80.62
+    },
+    {
+      "grp": "HEAT/HOT WATER",
+      "n_keyed": 1439228,
+      "repeats30": 1136698.0,
+      "repeats90": 1218428.0,
+      "repeat_rate30_pct": 78.98,
+      "repeat_rate90_pct": 84.66
+    },
+    {
+      "grp": "Noise - Street/Sidewalk",
+      "n_keyed": 1027630,
+      "repeats30": 684578.0,
+      "repeats90": 764507.0,
+      "repeat_rate30_pct": 66.62,
+      "repeat_rate90_pct": 74.4
+    },
+    {
+      "grp": "Blocked Driveway",
+      "n_keyed": 934179,
+      "repeats30": 355577.0,
+      "repeats90": 477793.0,
+      "repeat_rate30_pct": 38.06,
+      "repeat_rate90_pct": 51.15
+    },
+    {
+      "grp": "Request Large Bulky Item Collection",
+      "n_keyed": 632148,
+      "repeats30": 199554.0,
+      "repeats90": 280784.0,
+      "repeat_rate30_pct": 31.57,
+      "repeat_rate90_pct": 44.42
+    },
+    {
+      "grp": "UNSANITARY CONDITION",
+      "n_keyed": 605816,
+      "repeats30": 357857.0,
+      "repeats90": 433052.0,
+      "repeat_rate30_pct": 59.07,
+      "repeat_rate90_pct": 71.48
+    },
+    {
+      "grp": "Noise - Vehicle",
+      "n_keyed": 374190,
+      "repeats30": 214338.0,
+      "repeats90": 243021.0,
+      "repeat_rate30_pct": 57.28,
+      "repeat_rate90_pct": 64.95
+    },
+    {
+      "grp": "Noise - Commercial",
+      "n_keyed": 359050,
+      "repeats30": 258692.0,
+      "repeats90": 283814.0,
+      "repeat_rate30_pct": 72.05,
+      "repeat_rate90_pct": 79.05
+    },
+    {
+      "grp": "Abandoned Vehicle",
+      "n_keyed": 347492,
+      "repeats30": 132425.0,
+      "repeats90": 154712.0,
+      "repeat_rate30_pct": 38.11,
+      "repeat_rate90_pct": 44.52
+    },
+    {
+      "grp": "PLUMBING",
+      "n_keyed": 343427,
+      "repeats30": 185040.0,
+      "repeats90": 225877.0,
+      "repeat_rate30_pct": 53.88,
+      "repeat_rate90_pct": 65.77
+    },
+    {
+      "grp": "Street Condition",
+      "n_keyed": 325094,
+      "repeats30": 133835.0,
+      "repeats90": 165561.0,
+      "repeat_rate30_pct": 41.17,
+      "repeat_rate90_pct": 50.93
+    },
+    {
+      "grp": "PAINT/PLASTER",
+      "n_keyed": 320063,
+      "repeats30": 173441.0,
+      "repeats90": 214318.0,
+      "repeat_rate30_pct": 54.19,
+      "repeat_rate90_pct": 66.96
+    },
+    {
+      "grp": "Water System",
+      "n_keyed": 306023,
+      "repeats30": 99965.0,
+      "repeats90": 113607.0,
+      "repeat_rate30_pct": 32.67,
+      "repeat_rate90_pct": 37.12
+    },
+    {
+      "grp": "Noise",
+      "n_keyed": 274188,
+      "repeats30": 106958.0,
+      "repeats90": 131339.0,
+      "repeat_rate30_pct": 39.01,
+      "repeat_rate90_pct": 47.9
+    }
+  ],
+  "high_repeat_rate_types_n1000": [
+    {
+      "grp": "Drug Activity",
+      "n_keyed": 86951,
+      "repeats30": 72929.0,
+      "repeats90": 74437.0,
+      "repeat_rate30_pct": 83.87,
+      "repeat_rate90_pct": 85.61
+    },
+    {
+      "grp": "Noise - Helicopter",
+      "n_keyed": 170851,
+      "repeats30": 135766.0,
+      "repeats90": 145769.0,
+      "repeat_rate30_pct": 79.46,
+      "repeat_rate90_pct": 85.32
+    },
+    {
+      "grp": "HEAT/HOT WATER",
+      "n_keyed": 1439228,
+      "repeats30": 1136698.0,
+      "repeats90": 1218428.0,
+      "repeat_rate30_pct": 78.98,
+      "repeat_rate90_pct": 84.66
+    },
+    {
+      "grp": "Noise - Park",
+      "n_keyed": 51799,
+      "repeats30": 39020.0,
+      "repeats90": 42061.0,
+      "repeat_rate30_pct": 75.33,
+      "repeat_rate90_pct": 81.2
+    },
+    {
+      "grp": "Noise - Residential",
+      "n_keyed": 2287089,
+      "repeats30": 1697473.0,
+      "repeats90": 1843876.0,
+      "repeat_rate30_pct": 74.22,
+      "repeat_rate90_pct": 80.62
+    },
+    {
+      "grp": "Maintenance or Facility",
+      "n_keyed": 121676,
+      "repeats30": 88343.0,
+      "repeats90": 100766.0,
+      "repeat_rate30_pct": 72.61,
+      "repeat_rate90_pct": 82.82
+    },
+    {
+      "grp": "Noise - Commercial",
+      "n_keyed": 359050,
+      "repeats30": 258692.0,
+      "repeats90": 283814.0,
+      "repeat_rate30_pct": 72.05,
+      "repeat_rate90_pct": 79.05
+    },
+    {
+      "grp": "Noise - House of Worship",
+      "n_keyed": 9957,
+      "repeats30": 7094.0,
+      "repeats90": 7366.0,
+      "repeat_rate30_pct": 71.25,
+      "repeat_rate90_pct": 73.98
+    },
+    {
+      "grp": "Vendor Enforcement",
+      "n_keyed": 68989,
+      "repeats30": 48419.0,
+      "repeats90": 52889.0,
+      "repeat_rate30_pct": 70.18,
+      "repeat_rate90_pct": 76.66
+    },
+    {
+      "grp": "Encampment",
+      "n_keyed": 165077,
+      "repeats30": 115577.0,
+      "repeats90": 124205.0,
+      "repeat_rate30_pct": 70.01,
+      "repeat_rate90_pct": 75.24
+    },
+    {
+      "grp": "Animal in a Park",
+      "n_keyed": 27100,
+      "repeats30": 18072.0,
+      "repeats90": 20666.0,
+      "repeat_rate30_pct": 66.69,
+      "repeat_rate90_pct": 76.26
+    },
+    {
+      "grp": "Noise - Street/Sidewalk",
+      "n_keyed": 1027630,
+      "repeats30": 684578.0,
+      "repeats90": 764507.0,
+      "repeat_rate30_pct": 66.62,
+      "repeat_rate90_pct": 74.4
+    },
+    {
+      "grp": "Traffic Signal Condition",
+      "n_keyed": 1094,
+      "repeats30": 711.0,
+      "repeats90": 857.0,
+      "repeat_rate30_pct": 64.99,
+      "repeat_rate90_pct": 78.34
+    },
+    {
+      "grp": "Illegal Parking",
+      "n_keyed": 2476796,
+      "repeats30": 1509583.0,
+      "repeats90": 1749290.0,
+      "repeat_rate30_pct": 60.95,
+      "repeat_rate90_pct": 70.63
+    },
+    {
+      "grp": "Violation of Park Rules",
+      "n_keyed": 27662,
+      "repeats30": 16756.0,
+      "repeats90": 19730.0,
+      "repeat_rate30_pct": 60.57,
+      "repeat_rate90_pct": 71.33
+    }
+  ],
+  "agencies": [
+    {
+      "grp": "NYPD",
+      "n_keyed": 8575676,
+      "repeats30": 5273686.0,
+      "repeats90": 5975452.0,
+      "repeat_rate30_pct": 61.5,
+      "repeat_rate90_pct": 69.68
+    },
+    {
+      "grp": "HPD",
+      "n_keyed": 3842292,
+      "repeats30": 2326369.0,
+      "repeats90": 2705796.0,
+      "repeat_rate30_pct": 60.55,
+      "repeat_rate90_pct": 70.42
+    },
+    {
+      "grp": "DSNY",
+      "n_keyed": 2193917,
+      "repeats30": 576169.0,
+      "repeats90": 772250.0,
+      "repeat_rate30_pct": 26.26,
+      "repeat_rate90_pct": 35.2
+    },
+    {
+      "grp": "DEP",
+      "n_keyed": 915718,
+      "repeats30": 279485.0,
+      "repeats90": 331319.0,
+      "repeat_rate30_pct": 30.52,
+      "repeat_rate90_pct": 36.18
+    },
+    {
+      "grp": "DOT",
+      "n_keyed": 756487,
+      "repeats30": 224052.0,
+      "repeats90": 285805.0,
+      "repeat_rate30_pct": 29.62,
+      "repeat_rate90_pct": 37.78
+    },
+    {
+      "grp": "DPR",
+      "n_keyed": 741161,
+      "repeats30": 219038.0,
+      "repeats90": 267228.0,
+      "repeat_rate30_pct": 29.55,
+      "repeat_rate90_pct": 36.06
+    },
+    {
+      "grp": "DOB",
+      "n_keyed": 573598,
+      "repeats30": 158935.0,
+      "repeats90": 202925.0,
+      "repeat_rate30_pct": 27.71,
+      "repeat_rate90_pct": 35.38
+    },
+    {
+      "grp": "DOHMH",
+      "n_keyed": 480029,
+      "repeats30": 140079.0,
+      "repeats90": 182038.0,
+      "repeat_rate30_pct": 29.18,
+      "repeat_rate90_pct": 37.92
+    },
+    {
+      "grp": "DHS",
+      "n_keyed": 210837,
+      "repeats30": 119810.0,
+      "repeats90": 135138.0,
+      "repeat_rate30_pct": 56.83,
+      "repeat_rate90_pct": 64.1
+    },
+    {
+      "grp": "TLC",
+      "n_keyed": 171685,
+      "repeats30": 68959.0,
+      "repeats90": 85173.0,
+      "repeat_rate30_pct": 40.17,
+      "repeat_rate90_pct": 49.61
+    },
+    {
+      "grp": "EDC",
+      "n_keyed": 170851,
+      "repeats30": 135766.0,
+      "repeats90": 145769.0,
+      "repeat_rate30_pct": 79.46,
+      "repeat_rate90_pct": 85.32
+    },
+    {
+      "grp": "DCWP",
+      "n_keyed": 109714,
+      "repeats30": 30898.0,
+      "repeats90": 42677.0,
+      "repeat_rate30_pct": 28.16,
+      "repeat_rate90_pct": 38.9
+    },
+    {
+      "grp": "OSE",
+      "n_keyed": 70952,
+      "repeats30": 32114.0,
+      "repeats90": 40158.0,
+      "repeat_rate30_pct": 45.26,
+      "repeat_rate90_pct": 56.6
+    },
+    {
+      "grp": "DCA",
+      "n_keyed": 27833,
+      "repeats30": 14685.0,
+      "repeats90": 16553.0,
+      "repeat_rate30_pct": 52.76,
+      "repeat_rate90_pct": 59.47
+    },
+    {
+      "grp": "DOE",
+      "n_keyed": 7970,
+      "repeats30": 3260.0,
+      "repeats90": 3869.0,
+      "repeat_rate30_pct": 40.9,
+      "repeat_rate90_pct": 48.54
+    },
+    {
+      "grp": "OOS",
+      "n_keyed": 1108,
+      "repeats30": 301.0,
+      "repeats90": 379.0,
+      "repeat_rate30_pct": 27.17,
+      "repeat_rate90_pct": 34.21
+    },
+    {
+      "grp": "OTI",
+      "n_keyed": 643,
+      "repeats30": 90.0,
+      "repeats90": 132.0,
+      "repeat_rate30_pct": 14.0,
+      "repeat_rate90_pct": 20.53
+    },
+    {
+      "grp": "DOITT",
+      "n_keyed": 400,
+      "repeats30": 52.0,
+      "repeats90": 73.0,
+      "repeat_rate30_pct": 13.0,
+      "repeat_rate90_pct": 18.25
+    },
+    {
+      "grp": "3-1-1",
+      "n_keyed": 1,
+      "repeats30": 0.0,
+      "repeats90": 0.0,
+      "repeat_rate30_pct": 0.0,
+      "repeat_rate90_pct": 0.0
+    }
+  ],
+  "boroughs": [
+    {
+      "grp": "BROOKLYN",
+      "n_keyed": 5669041,
+      "repeats30": 2650115.0,
+      "repeats90": 3141348.0,
+      "repeat_rate30_pct": 46.75,
+      "repeat_rate90_pct": 55.41
+    },
+    {
+      "grp": "QUEENS",
+      "n_keyed": 4503626,
+      "repeats30": 2007563.0,
+      "repeats90": 2369064.0,
+      "repeat_rate30_pct": 44.58,
+      "repeat_rate90_pct": 52.6
+    },
+    {
+      "grp": "BRONX",
+      "n_keyed": 4093317,
+      "repeats30": 2546801.0,
+      "repeats90": 2884854.0,
+      "repeat_rate30_pct": 62.22,
+      "repeat_rate90_pct": 70.48
+    },
+    {
+      "grp": "MANHATTAN",
+      "n_keyed": 3805977,
+      "repeats30": 2151704.0,
+      "repeats90": 2496744.0,
+      "repeat_rate30_pct": 56.53,
+      "repeat_rate90_pct": 65.6
+    },
+    {
+      "grp": "STATEN ISLAND",
+      "n_keyed": 775452,
+      "repeats30": 246043.0,
+      "repeats90": 298956.0,
+      "repeat_rate30_pct": 31.73,
+      "repeat_rate90_pct": 38.55
+    },
+    {
+      "grp": "Unspecified",
+      "n_keyed": 3396,
+      "repeats30": 1491.0,
+      "repeats90": 1733.0,
+      "repeat_rate30_pct": 43.9,
+      "repeat_rate90_pct": 51.03
+    },
+    {
+      "grp": NaN,
+      "n_keyed": 63,
+      "repeats30": 31.0,
+      "repeats90": 35.0,
+      "repeat_rate30_pct": 49.21,
+      "repeat_rate90_pct": 55.56
+    }
+  ],
+  "rac_by_type": [
+    {
+      "complaint_type": "Illegal Parking",
+      "n_repeat_after_closure": 1313946,
+      "median_closure_gap_days": 2.75,
+      "p25_days": 0.77,
+      "p75_days": 8.41
+    },
+    {
+      "complaint_type": "Noise - Residential",
+      "n_repeat_after_closure": 1051666,
+      "median_closure_gap_days": 1.78,
+      "p25_days": 0.26,
+      "p75_days": 6.93
+    },
+    {
+      "complaint_type": "Noise - Street/Sidewalk",
+      "n_repeat_after_closure": 521685,
+      "median_closure_gap_days": 2.37,
+      "p25_days": 0.37,
+      "p75_days": 8.03
+    },
+    {
+      "complaint_type": "HEAT/HOT WATER",
+      "n_repeat_after_closure": 460711,
+      "median_closure_gap_days": 3.63,
+      "p25_days": 1.01,
+      "p75_days": 9.56
+    },
+    {
+      "complaint_type": "Blocked Driveway",
+      "n_repeat_after_closure": 296966,
+      "median_closure_gap_days": 4.91,
+      "p25_days": 0.83,
+      "p75_days": 13.73
+    },
+    {
+      "complaint_type": "Noise - Commercial",
+      "n_repeat_after_closure": 198622,
+      "median_closure_gap_days": 2.34,
+      "p25_days": 0.62,
+      "p75_days": 7.07
+    },
+    {
+      "complaint_type": "Request Large Bulky Item Collection",
+      "n_repeat_after_closure": 161867,
+      "median_closure_gap_days": 5.6,
+      "p25_days": 1.97,
+      "p75_days": 12.66
+    },
+    {
+      "complaint_type": "Noise - Vehicle",
+      "n_repeat_after_closure": 159976,
+      "median_closure_gap_days": 2.12,
+      "p25_days": 0.29,
+      "p75_days": 8.25
+    },
+    {
+      "complaint_type": "Abandoned Vehicle",
+      "n_repeat_after_closure": 110716,
+      "median_closure_gap_days": 2.63,
+      "p25_days": 0.54,
+      "p75_days": 8.78
+    },
+    {
+      "complaint_type": "Non-Emergency Police Matter",
+      "n_repeat_after_closure": 83975,
+      "median_closure_gap_days": 2.04,
+      "p25_days": 0.6,
+      "p75_days": 7.27
+    },
+    {
+      "complaint_type": "Street Condition",
+      "n_repeat_after_closure": 78761,
+      "median_closure_gap_days": 5.34,
+      "p25_days": 1.18,
+      "p75_days": 12.95
+    },
+    {
+      "complaint_type": "Water System",
+      "n_repeat_after_closure": 72278,
+      "median_closure_gap_days": 1.98,
+      "p25_days": 0.39,
+      "p75_days": 7.79
+    },
+    {
+      "complaint_type": "UNSANITARY CONDITION",
+      "n_repeat_after_closure": 65649,
+      "median_closure_gap_days": 7.06,
+      "p25_days": 2.8,
+      "p75_days": 13.62
+    },
+    {
+      "complaint_type": "Encampment",
+      "n_repeat_after_closure": 61871,
+      "median_closure_gap_days": 1.33,
+      "p25_days": 0.21,
+      "p75_days": 5.94
+    },
+    {
+      "complaint_type": "Noise",
+      "n_repeat_after_closure": 51319,
+      "median_closure_gap_days": 5.87,
+      "p25_days": 1.7,
+      "p75_days": 12.99
+    }
+  ]
+}

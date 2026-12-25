@@ -1,0 +1,69 @@
+rows=5000 cols=16
+
+== Status distribution ==
+status
+Closed         4975
+In Progress      23
+Pending           1
+Open              1
+
+== Agency distribution (top 10) ==
+agency
+NYPD     3197
+HPD       868
+DSNY      259
+EDC       130
+DOT       126
+DEP       113
+DOHMH      91
+DOB        70
+DPR        67
+TLC        39
+
+== Complaint type (top 10) ==
+complaint_type
+Noise - Residential        1144
+Illegal Parking             750
+HEAT/HOT WATER              501
+Blocked Driveway            359
+Noise - Street/Sidewalk     239
+Noise - Commercial          196
+Illegal Fireworks           134
+Noise - Helicopter          130
+Abandoned Vehicle           109
+UNSANITARY CONDITION         95
+
+== Borough distribution ==
+borough
+BROOKLYN         1545
+QUEENS           1325
+MANHATTAN        1048
+BRONX             890
+STATEN ISLAND     188
+Unspecified         4
+
+Closed rows: 4975 (99.5% of sample)
+Closed with valid closed_date (>= created_date): 4962 (99.7% of closed)
+Closed with closed_date BEFORE created_date (data quirk): 0
+
+== Median resolution time (hours), selected complaint types ==
+Noise - Residential       n= 1144  median=    0.59 h  p90=     2.46 h
+HEAT/HOT WATER            n=  501  median=   30.99 h  p90=    57.40 h
+Blocked Driveway          n=  359  median=    1.70 h  p90=    10.39 h
+Illegal Parking           n=  750  median=    1.50 h  p90=    11.56 h
+Street Condition          n=   39  median=   22.25 h  p90=   263.98 h
+
+== Median resolution time (hours) by agency, n>=50 ==
+            median  count
+agency                   
+NYPD      0.707222   3197
+DOHMH    24.000278     81
+DEP      27.500000    111
+DSNY     37.855833    257
+DOT      40.433333    125
+HPD      49.174444    867
+EDC     432.465833    126
+DPR     551.508194     64
+DOB     672.685000     70
+
+Overall median resolution (valid closed): 1.85 h

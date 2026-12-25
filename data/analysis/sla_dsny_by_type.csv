@@ -1,0 +1,2 @@
+complaint_type,n_closed_valid,n_late,pct_late,median_offset_hours,median_late_hours,median_early_hours,p90_offset_hours
+Graffiti,68482,40094,58.55,714.3,935.88,585.74,7593.57

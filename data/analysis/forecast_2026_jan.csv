@@ -1,0 +1,1989 @@
+segment_type,segment,date,forecast,weather_basis
+agency,DCWP,2026-01-01,28.579589181336736,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-02,48.61014389535428,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-03,35.963656151518244,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-04,31.734101595235494,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-05,47.12222470032618,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-06,50.81943137218941,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-07,50.74728798855747,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-08,46.95415704144892,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-09,42.25267780900308,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-10,35.388711681521585,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-11,29.590184778552597,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-12,49.684790558506606,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-13,49.98981996103175,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-14,47.05270919356218,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-15,46.53318403147138,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-16,45.898174503854655,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-17,38.76145991923237,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-18,30.629545334402327,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-19,32.26933692728526,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-20,50.52606691741953,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-21,45.92136941852711,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-22,46.33459449392167,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-23,45.195284889376744,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-24,38.87689894509727,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-25,33.629644398689344,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-26,54.16241124573001,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-27,50.074980712912165,climatology_2021_2025_monthday_mean
+agency,DCWP,2026-01-28,44.383805039196744,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-01,317.19631746767675,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-02,374.8426068968972,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-03,347.9180118937244,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-04,330.3209449242915,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-05,512.0712247930193,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-06,518.41491641216,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-07,518.4738619234129,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-08,505.01178305741126,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-09,466.825267051565,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-10,378.26079000011663,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-11,377.87969870785895,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-12,545.483942001142,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-13,543.7973872924833,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-14,599.9181410418411,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-15,572.0531674962403,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-16,521.5257777608056,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-17,446.34491491026415,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-18,389.1726206631439,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-19,350.5425804944202,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-20,541.3548291520511,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-21,572.1006329181164,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-22,560.8918811973886,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-23,526.4097055995242,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-24,414.6372331714067,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-25,392.82272110115434,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-26,604.9539266561312,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-27,581.6099613653196,climatology_2021_2025_monthday_mean
+agency,DEP,2026-01-28,606.312099923467,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-01,37.00724387038289,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-02,59.96492126359182,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-03,53.02550765179938,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-04,52.937187557964336,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-05,69.05413319231303,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-06,63.54769583502227,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-07,61.05660588414928,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-08,67.39429506287881,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-09,60.41178341140227,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-10,58.96365135472384,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-11,50.963550225921715,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-12,69.36071987603583,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-13,65.7907632196687,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-14,65.48002984330508,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-15,71.03791793622683,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-16,59.648943783221895,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-17,47.29141559261102,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-18,50.723963509702116,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-19,41.44472770413673,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-20,67.12120956131474,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-21,62.44446683588729,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-22,63.24432443948173,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-23,56.013256561033394,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-24,45.869442033730095,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-25,50.643219038141154,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-26,66.57384795860905,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-27,66.82005678504211,climatology_2021_2025_monthday_mean
+agency,DHS,2026-01-28,61.33580499287932,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-01,216.38574784852344,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-02,306.7144071222498,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-03,213.62477884821922,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-04,190.72281333062963,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-05,353.23664988304694,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-06,344.2442309797414,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-07,337.6870223413166,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-08,338.28854195250136,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-09,355.7192046152788,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-10,254.53100505052353,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-11,219.61699451447754,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-12,386.825272938744,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-13,530.3378578640537,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-14,544.548774152813,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-15,542.0314938050778,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-16,609.6295603235371,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-17,418.76899379947525,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-18,416.9049952855652,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-19,404.8160065775287,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-20,565.0475140044254,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-21,555.3494405891494,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-22,555.3494405891494,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-23,298.9105234341774,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-24,70.13331161028833,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-25,14.355435717448392,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-26,206.0626672353809,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-27,223.3027826770418,climatology_2021_2025_monthday_mean
+agency,DOB,2026-01-28,415.9935229804104,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-01,127.53443756401082,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-02,147.80249110794475,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-03,113.58075675634768,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-04,124.91251148843396,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-05,181.38984970459822,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-06,184.36016932632964,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-07,183.39643617663035,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-08,185.37394014591658,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-09,158.56221887482644,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-10,118.64096521815867,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-11,117.66772600582055,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-12,158.39157779653206,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-13,156.88891325758996,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-14,163.36577853997395,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-15,140.12503407074988,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-16,123.81620261348627,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-17,108.71479298035645,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-18,102.69088534882638,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-19,123.7712815764008,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-20,150.15195241636647,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-21,163.64040083410256,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-22,151.78263610496066,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-23,140.77015040448532,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-24,109.91764274590871,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-25,113.00461740151727,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-26,157.93516662786078,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-27,156.74103825555116,climatology_2021_2025_monthday_mean
+agency,DOHMH,2026-01-28,161.29945732374486,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-01,372.68692087601295,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-02,493.79195858222613,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-03,324.44399989803276,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-04,332.0552283957866,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-05,665.2877964290066,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-06,682.8148751290147,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-07,706.3995638685993,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-08,658.606717165087,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-09,542.6965222388166,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-10,327.6188288114251,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-11,357.42798503873286,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-12,642.8922386838963,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-13,657.1575358128845,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-14,670.6456591069757,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-15,625.3527056754422,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-16,582.5442898555775,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-17,352.8505957054483,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-18,330.56899390993095,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-19,374.26670455672223,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-20,652.1364456049442,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-21,663.7728411424406,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-22,606.3481469990354,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-23,530.7398364157627,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-24,326.46790165611225,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-25,331.16806774404563,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-26,741.9963879634439,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-27,707.3670671343444,climatology_2021_2025_monthday_mean
+agency,DOT,2026-01-28,636.1009194239282,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-01,128.28827421305675,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-02,159.87481838122204,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-03,100.2340225829,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-04,90.2266089773861,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-05,126.6607987373584,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-06,155.25742237004377,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-07,160.7003865528532,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-08,171.45681325443144,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-09,174.4166772864968,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-10,113.29902150577527,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-11,124.4361046711224,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-12,158.29744853738424,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-13,125.69987091863622,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-14,110.22888703270843,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-15,115.73915582516352,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-16,129.67247789761325,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-17,87.17829012127159,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-18,85.93168952653787,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-19,119.35454742577863,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-20,130.45680603666014,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-21,116.43871698216427,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-22,126.09617247499672,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-23,103.4796818640658,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-24,79.40782555744411,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-25,88.42249248858766,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-26,115.3913034681125,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-27,133.1033442504055,climatology_2021_2025_monthday_mean
+agency,DPR,2026-01-28,156.16180576902232,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-01,522.9125938524237,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-02,701.0388403962598,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-03,659.9730020737921,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-04,804.0584735116412,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-05,860.0538935528672,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-06,876.6988595511868,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-07,830.5549942171348,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-08,821.9941847469597,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-09,801.2283105789543,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-10,679.0898099606284,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-11,883.253525722656,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-12,974.7165195422987,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-13,954.8252186667029,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-14,904.1205329534505,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-15,869.3151760562729,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-16,811.3186350370396,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-17,637.8507686381698,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-18,672.5801663018706,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-19,664.5872051449979,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-20,939.8452702418197,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-21,937.7993450731434,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-22,920.3300707623346,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-23,823.2124322446182,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-24,651.9225945639771,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-25,750.8624945071633,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-26,991.3523126575914,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-27,1017.9762090197418,climatology_2021_2025_monthday_mean
+agency,DSNY,2026-01-28,968.6244272103955,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-01,29.870469325087374,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-02,41.674121351050346,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-03,27.092248672988987,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-04,43.247614933929945,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-05,43.4987693705328,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-06,42.9525882985038,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-07,49.37269247461025,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-08,42.31787518832244,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-09,30.02764000225048,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-10,26.62867145130418,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-11,35.93730469622101,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-12,49.90784843274737,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-13,48.41455276354184,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-14,53.26579751066711,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-15,61.055586755759855,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-16,54.206994890217125,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-17,43.35752977728665,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-18,64.75008588800434,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-19,53.097820421011576,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-20,61.428417081553235,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-21,62.98174786070663,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-22,65.43243683778074,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-23,61.11910344142865,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-24,47.423986372551546,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-25,36.58598180140145,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-26,63.2926795253401,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-27,58.86207260673112,climatology_2021_2025_monthday_mean
+agency,EDC,2026-01-28,56.18221457737315,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-01,2754.947273631577,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-02,2932.255142638102,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-03,2555.7628535844797,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-04,2521.9317814063656,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-05,3565.858658907289,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-06,3289.7870257072173,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-07,3350.640857861535,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-08,3271.9507075453253,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-09,3288.894888249415,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-10,2561.110349920457,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-11,2446.6702097469456,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-12,3261.6309217259604,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-13,3376.8493174575506,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-14,3102.88540405821,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-15,3089.193506206795,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-16,3062.4120678224713,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-17,2365.28066462671,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-18,2277.5707282198387,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-19,3121.7187781619623,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-20,3285.6855793117684,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-21,3129.1679582879106,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-22,3107.2879666385334,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-23,2907.59199120505,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-24,2169.886902424561,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-25,2027.4008285534412,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-26,3126.5596354547192,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-27,3138.1383255562137,climatology_2021_2025_monthday_mean
+agency,HPD,2026-01-28,2967.1344447613683,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-01,3927.8966942604443,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-02,3872.1720930574306,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-03,3824.8547844957193,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-04,3725.0693585601985,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-05,3542.936320506705,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-06,3408.9475392958366,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-07,3399.907987418141,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-08,3405.4701791192415,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-09,3834.5507886658315,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-10,4003.71069001323,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-11,4186.4461135955125,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-12,3755.938812874351,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-13,3814.105306298062,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-14,3500.265942307492,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-15,3447.8521243304112,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-16,3511.487555385866,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-17,3618.830612525959,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-18,3703.5021519593693,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-19,3631.7616864030906,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-20,3754.619733340087,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-21,3727.706943563681,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-22,3828.644338645619,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-23,3978.297986159982,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-24,4300.549188083985,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-25,4132.933572857846,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-26,3491.3399449230437,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-27,3564.160510953461,climatology_2021_2025_monthday_mean
+agency,NYPD,2026-01-28,3549.9066108171655,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-01,74.92419541549891,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-02,93.79881863500468,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-03,74.5739636825423,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-04,69.7954641403086,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-05,104.98827017703181,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-06,115.94473034156408,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-07,108.69099549626047,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-08,115.02635230428086,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-09,104.73862783772589,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-10,82.3452957596813,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-11,82.4201097030321,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-12,113.97758516964589,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-13,105.68577691749148,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-14,106.39548344407686,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-15,106.24865948927592,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-16,101.51669717406476,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-17,82.76630890045712,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-18,62.7938010487575,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-19,55.97042633457033,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-20,96.92824604916105,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-21,111.78097222407081,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-22,120.27857936810405,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-23,108.123248286767,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-24,86.62212158494135,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-25,99.41988792162131,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-26,103.78890007660166,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-27,108.95144834323172,climatology_2021_2025_monthday_mean
+agency,TLC,2026-01-28,96.63524187714575,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-01,1649.4071439874176,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-02,2265.8706432182307,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-03,2408.2403110945706,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-04,2277.5888449387467,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-05,2607.88263433751,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-06,2238.5040264669337,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-07,2087.2774587111353,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-08,1890.1097110659991,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-09,2287.9460323093404,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-10,2944.303847065798,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-11,3532.0296239241147,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-12,3765.0630787383193,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-13,3841.1296027583894,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-14,3458.3682221060417,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-15,4057.0987568326423,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-16,4161.546391922361,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-17,3867.4854147442343,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-18,3737.3649649439135,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-19,4021.9915500750267,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-20,4771.085655248992,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-21,4866.660181772228,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-22,5249.179885482206,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-23,5088.539928807066,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-24,5080.5530894709445,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-25,5114.308766450018,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-26,5181.726480808245,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-27,5074.527049230225,climatology_2021_2025_monthday_mean
+borough,BRONX,2026-01-28,4886.93797455289,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-01,2419.0730240176117,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-02,2690.1421298871414,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-03,2409.800121778816,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-04,2614.9432238050404,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-05,3138.4001971262414,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-06,3097.866534194879,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-07,3235.9443810496164,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-08,3232.6731250018547,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-09,3117.8024469213824,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-10,2498.8170145431413,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-11,2582.680274845944,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-12,3178.4416765944848,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-13,3094.0002991904103,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-14,3054.911314431551,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-15,3109.1672981425627,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-16,3004.217504801039,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-17,2449.25551795163,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-18,2467.514702188311,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-19,2646.7586299367194,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-20,3306.8344807911153,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-21,3175.1177858983915,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-22,3070.365033221512,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-23,2945.228476756282,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-24,2467.7347616535267,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-25,2584.64719160912,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-26,3113.434262122105,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-27,3137.660846780679,climatology_2021_2025_monthday_mean
+borough,BROOKLYN,2026-01-28,3026.1274027011955,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-01,1461.8393498199953,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-02,1793.3157716092637,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-03,1579.2216000566332,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-04,1591.2328334866552,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-05,1957.5855497789205,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-06,1874.1295554476055,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-07,1940.4940500650757,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-08,1979.4339087831286,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-09,1933.0167271984917,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-10,1638.962925823182,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-11,1513.9979354403392,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-12,1923.9320345781566,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-13,1871.5110379233377,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-14,1933.3807757760574,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-15,1911.8211659083095,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-16,1930.904529875022,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-17,1624.2471751146568,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-18,1409.8780213223938,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-19,1582.0839211132447,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-20,1907.0843996823967,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-21,1954.9602484185546,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-22,1928.8107170634107,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-23,1923.8637592901632,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-24,1632.8187568143842,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-25,1425.514413198663,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-26,1929.7179179884465,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-27,1870.040541624153,climatology_2021_2025_monthday_mean
+borough,MANHATTAN,2026-01-28,1891.0346876732801,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-01,2141.9303766681564,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-02,2222.522062380135,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-03,2021.6112161747312,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-04,2104.174421342005,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-05,2543.1116910807655,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-06,2543.340605834724,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-07,2497.435670606442,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-08,2422.9427358407615,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-09,2300.0179135422304,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-10,2062.7398756090483,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-11,2214.758221677034,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-12,2589.616163607071,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-13,2535.253601363651,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-14,2509.953037446444,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-15,2471.524335287897,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-16,2405.1439148255245,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-17,2092.035915258186,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-18,2182.391190147716,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-19,2404.913164258907,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-20,2414.95874132112,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-21,2395.3395020137486,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-22,2361.532034183575,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-23,2299.7823767590435,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-24,2053.427014236846,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-25,2204.090517074453,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-26,2533.7160573487636,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-27,2446.136019668334,climatology_2021_2025_monthday_mean
+borough,QUEENS,2026-01-28,2391.090410855349,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-01,316.8156621151726,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-02,379.86709434560237,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-03,328.4913716816852,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-04,335.0797953379487,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-05,416.9212583135948,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-06,393.5208815485554,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-07,392.22505201724147,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-08,379.55934211093637,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-09,382.0744465051273,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-10,321.7858391126708,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-11,327.25881275543446,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-12,424.5859629503048,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-13,442.6098366667138,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-14,426.04773226352285,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-15,398.62597972427534,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-16,406.41048700809176,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-17,331.1167549560897,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-18,311.02476612455786,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-19,349.01049070619484,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-20,423.4863460058947,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-21,406.4234452083198,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-22,406.33764266977516,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-23,393.1646544020264,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-24,318.1678210122349,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-25,316.60507115861407,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-26,416.23176722740754,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-27,434.60399118197734,climatology_2021_2025_monthday_mean
+borough,STATEN ISLAND,2026-01-28,422.29417710923633,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-01,7627.810479499493,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-02,9157.052291913753,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-03,9035.129564483432,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-04,9265.474786385605,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-05,10765.047053671982,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-06,11373.968772225426,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-07,12093.58385357416,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-08,12346.59251173254,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-09,12711.297083478286,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-10,12016.655285038389,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-11,12499.157120278,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-12,13287.50137714161,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-13,12941.20385829621,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-14,13299.821923156287,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-15,12850.99926335334,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-16,13013.914919419283,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-17,12299.306542393892,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-18,12699.279331997597,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-19,12497.855539482822,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-20,12474.42121690342,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-21,11871.222076192857,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-22,12451.779521307682,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-23,11880.166634064462,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-24,11210.45576289747,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-25,10634.528519931133,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-26,10697.504639348568,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-27,9814.809318762002,climatology_2021_2025_monthday_mean
+citywide,ALL,2026-01-28,9445.827853115947,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-01,46.61625719352556,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-02,68.34158839345628,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-03,42.69131894088469,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-04,39.005274528118036,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-05,87.88983496497988,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-06,79.5705167668182,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-07,81.05591835984781,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-08,84.33022629739011,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-09,79.15552602620983,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-10,43.073701762429884,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-11,39.50694047032694,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-12,92.13324082396045,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-13,87.29556223685918,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-14,82.37453571508117,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-15,78.54379714813254,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-16,70.39699235557319,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-17,38.5768184749438,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-18,37.462649583402815,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-19,58.599645205873095,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-20,81.72791130214958,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-21,76.39449672240445,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-22,75.07946120980353,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-23,71.0260928542936,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-24,40.879489666360016,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-25,38.561083522603624,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-26,78.77927044324004,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-27,86.28261581210516,climatology_2021_2025_monthday_mean
+complaint_type,APPLIANCE,2026-01-28,74.65139260302355,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-01,108.20798917483275,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-02,154.9466670468522,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-03,128.03206853478778,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-04,120.2943921500438,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-05,199.15964979038716,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-06,209.0836175411721,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-07,199.5916666764542,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-08,192.64299154591222,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-09,197.76442751412029,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-10,120.3675207368673,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-11,130.02924774936704,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-12,207.88836081180708,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-13,208.5152912058822,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-14,199.90760251043096,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-15,207.83697927107073,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-16,178.4258594652942,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-17,131.82415317015054,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-18,109.50341054904287,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-19,136.06758099210285,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-20,185.70778830720013,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-21,187.8827582172652,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-22,210.27959673449118,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-23,194.6032541702982,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-24,150.87229121570275,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-25,148.64887803244665,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-26,216.82849294720108,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-27,207.7575996496309,climatology_2021_2025_monthday_mean
+complaint_type,Abandoned Vehicle,2026-01-28,204.4382332115648,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-01,17.046862153741294,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-02,24.525566083421904,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-03,13.898889546538099,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-04,12.961722219991831,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-05,27.88236239500183,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-06,32.52278438644417,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-07,36.664013551454865,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-08,36.33937330855517,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-09,31.275942833467457,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-10,17.298884426403053,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-11,16.21887222642661,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-12,34.62745558375872,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-13,40.34422748569931,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-14,34.74624284512772,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-15,35.68824216053587,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-16,35.66048910012135,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-17,18.17360071162456,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-18,15.373446474093338,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-19,27.098836250475,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-20,34.34278041065218,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-21,32.75848106950526,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-22,31.94933275482124,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-23,30.408195882466185,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-24,15.160832697376694,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-25,17.55643496330874,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-26,32.970754994079236,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-27,38.01519625250306,climatology_2021_2025_monthday_mean
+complaint_type,Air Quality,2026-01-28,38.165441085941694,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-01,23.545757254043515,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-02,26.43290413042986,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-03,30.611316744554706,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-04,21.712402537843538,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-05,31.947637076397154,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-06,35.73313554819918,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-07,35.92056817847585,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-08,34.34438338791316,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-09,33.41454101386328,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-10,26.023724457156344,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-11,33.218401479802786,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-12,40.022341327666545,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-13,36.15942335390352,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-14,33.424966618019056,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-15,31.99477866162089,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-16,31.447022090056656,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-17,28.967676012672317,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-18,25.770480440251006,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-19,34.514414507257435,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-20,35.016573238848125,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-21,32.03312050541737,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-22,28.953759932817995,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-23,29.55566273239966,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-24,28.013943671708265,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-25,28.562891096975083,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-26,34.201386158723864,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-27,35.337065074281774,climatology_2021_2025_monthday_mean
+complaint_type,Animal-Abuse,2026-01-28,33.60849152753655,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-01,511.71886614562953,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-02,513.9358269796367,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-03,517.9054890728211,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-04,513.9473690154641,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-05,519.857623632678,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-06,516.0717719414816,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-07,511.8777246066371,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-08,521.2028875304588,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-09,527.7900681740614,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-10,530.7375924601743,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-11,533.4452301501277,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-12,546.7279341831332,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-13,531.1967156752398,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-14,523.0976886662196,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-15,513.6922949526229,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-16,507.4478691783366,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-17,507.07023952513964,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-18,500.7919463611379,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-19,515.7143579228668,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-20,511.2762170233408,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-21,517.3268122491844,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-22,514.0052265998495,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-23,516.2401512411617,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-24,513.5349706474262,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-25,512.8880025915321,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-26,509.7976502423364,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-27,508.6268934690111,climatology_2021_2025_monthday_mean
+complaint_type,Blocked Driveway,2026-01-28,496.8208949722588,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-01,36.11530057508516,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-02,56.74885581672805,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-03,51.006629517380006,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-04,42.93593485419503,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-05,58.9163545142067,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-06,56.345236493155866,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-07,59.029467648625925,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-08,56.02112088249769,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-09,53.11702706176932,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-10,46.400382339339544,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-11,39.246274228398946,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-12,58.242803539798366,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-13,56.02742661793267,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-14,56.20387978923577,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-15,53.1516483054005,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-16,48.60271719043749,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-17,41.67862450663337,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-18,36.39308095247182,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-19,36.48465581330626,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-20,54.81733213811802,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-21,52.7366973408793,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-22,48.8521072148962,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-23,51.525023715230155,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-24,41.58669804104572,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-25,39.784332559035704,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-26,58.4850512647928,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-27,53.27166161676096,climatology_2021_2025_monthday_mean
+complaint_type,Building/Use,2026-01-28,52.66855360161484,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-01,28.579589181336736,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-02,48.61014389535428,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-03,35.963656151518244,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-04,31.734101595235494,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-05,47.12222470032618,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-06,50.81943137218941,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-07,50.74728798855747,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-08,46.95415704144892,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-09,42.25267780900308,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-10,35.388711681521585,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-11,29.590184778552597,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-12,49.684790558506606,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-13,49.98981996103175,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-14,47.05270919356218,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-15,46.53318403147138,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-16,45.898174503854655,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-17,38.76145991923237,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-18,30.629545334402327,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-19,32.26933692728526,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-20,50.52606691741953,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-21,45.92136941852711,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-22,46.33459449392167,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-23,45.195284889376744,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-24,38.87689894509727,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-25,33.629644398689344,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-26,54.16241124573001,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-27,50.074980712912165,climatology_2021_2025_monthday_mean
+complaint_type,Consumer Complaint,2026-01-28,44.383805039196744,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-01,76.35488073756639,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-02,120.35896722254344,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-03,84.96066339263514,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-04,78.46539701067903,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-05,178.50241094248213,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-06,183.92480344369056,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-07,174.36102722409538,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-08,176.37050187375564,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-09,178.48800486824825,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-10,94.77825877772058,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-11,79.15304757219407,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-12,185.31811562643801,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-13,191.1697747375546,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-14,185.23994752335977,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-15,194.33223373964861,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-16,194.33766877070693,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-17,94.51649306063622,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-18,72.43979220487621,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-19,125.2510762393522,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-20,193.1419927272735,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-21,175.01374448680005,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-22,158.32644459159349,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-23,134.86548940598527,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-24,83.50853270415035,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-25,82.46485400948953,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-26,161.11034250264848,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-27,186.9882142630287,climatology_2021_2025_monthday_mean
+complaint_type,DOOR/WINDOW,2026-01-28,157.76279996467917,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-01,43.14311666349454,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-02,34.63206869993917,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-03,36.82234717418356,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-04,29.753025659548314,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-05,35.04634785427477,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-06,36.78768681967897,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-07,36.1645014641208,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-08,37.66317336944235,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-09,34.607595845642095,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-10,21.472793203441444,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-11,24.754974302344547,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-12,21.921889274163863,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-13,28.032120970313947,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-14,25.10764366072561,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-15,30.996255865305717,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-16,27.135835860081627,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-17,26.27396196303178,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-18,37.288244577553236,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-19,51.25884412962545,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-20,30.75446629022923,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-21,27.689251942775858,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-22,29.55534723337163,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-23,29.89713081175796,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-24,17.860802424104545,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-25,22.248663444242048,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-26,26.393542021262082,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-27,33.15501727481885,climatology_2021_2025_monthday_mean
+complaint_type,Damaged Tree,2026-01-28,26.49610286433359,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-01,20.54876695077039,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-02,26.93242651602579,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-03,23.930058728470676,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-04,23.864745805564603,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-05,29.795312002828062,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-06,28.23192508476519,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-07,27.533308070580865,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-08,27.71075464383874,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-09,26.36868030384897,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-10,24.062359815892357,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-11,23.57015111769091,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-12,22.827348711897148,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-13,27.361874350414045,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-14,29.982219715722078,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-15,29.551732534697727,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-16,28.17751871142811,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-17,26.959286749530317,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-18,23.313070962372883,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-19,20.44400570093729,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-20,28.123901506227405,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-21,27.136093754420546,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-22,27.63108033879538,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-23,27.58493912874995,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-24,27.01198606314232,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-25,26.411590244477686,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-26,29.89399830047929,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-27,26.60598988461109,climatology_2021_2025_monthday_mean
+complaint_type,Dead Animal,2026-01-28,26.38571789597296,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-01,12.002156612728712,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-02,12.70707870978196,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-03,7.71275652749161,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-04,7.031497438622535,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-05,15.624770407257119,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-06,15.307254994887327,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-07,14.206492722282105,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-08,14.774100948223145,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-09,14.176513402273278,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-10,7.433052182989882,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-11,8.685515356527862,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-12,18.99801828667456,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-13,16.350911426313225,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-14,13.264716554834301,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-15,17.094456360649072,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-16,18.514402695569363,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-17,6.133763753861799,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-18,4.495824767349073,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-19,11.205144418063547,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-20,11.392865051444854,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-21,11.397766612353713,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-22,11.066463737391333,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-23,8.653595323686512,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-24,4.74435844476534,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-25,4.328486779977639,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-26,7.9644881220004144,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-27,9.878155501917933,climatology_2021_2025_monthday_mean
+complaint_type,Dead/Dying Tree,2026-01-28,11.084194205214603,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-01,67.59476275638056,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-02,99.60248399992078,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-03,76.13105712250338,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-04,73.71640892725529,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-05,100.53058512105227,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-06,102.73001600132163,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-07,98.25819734651073,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-08,105.1514792554172,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-09,97.53020597735052,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-10,85.89727093551373,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-11,85.6766481550461,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-12,104.23265485225997,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-13,105.19980074541851,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-14,102.09617864908634,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-15,102.02114406085575,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-16,100.48038132330458,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-17,84.61062875644386,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-18,72.78310140349701,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-19,78.33045320009097,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-20,109.34312364670629,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-21,110.82146728667391,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-22,111.95560068268604,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-23,105.71750979479572,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-24,83.61374223190958,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-25,83.38929347034842,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-26,105.08116682403826,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-27,107.3787226416921,climatology_2021_2025_monthday_mean
+complaint_type,Derelict Vehicles,2026-01-28,105.87721365908789,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-01,110.03781933288028,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-02,136.03316960617195,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-03,125.03275230740736,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-04,131.11050901203095,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-05,174.16961916768688,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-06,174.4908731919503,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-07,165.36912575856476,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-08,156.51400283035173,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-09,144.9765797946196,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-10,129.60891298148917,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-11,127.1340104348689,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-12,145.87944034616123,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-13,142.24345928709553,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-14,132.25409503411186,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-15,141.0736004078491,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-16,147.00530017521285,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-17,125.98603476884094,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-18,116.5606634851032,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-19,124.80770354229712,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-20,158.8827786026476,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-21,156.6360213223563,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-22,155.15740722756954,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-23,151.43753561383835,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-24,128.5724851444704,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-25,122.0707664523241,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-26,168.26349649754465,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-27,152.77836943360472,climatology_2021_2025_monthday_mean
+complaint_type,Dirty Condition,2026-01-28,145.54535559693804,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-01,19.44852766791162,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-02,17.67877673316151,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-03,12.564474180850366,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-04,13.421904888547576,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-05,21.473740289042247,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-06,22.671546554440095,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-07,19.603696130771482,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-08,24.482909785184365,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-09,19.251742362694486,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-10,13.937370402017569,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-11,14.248410511604245,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-12,21.524044755300554,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-13,22.580111786395033,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-14,21.68560511668774,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-15,28.93266818064036,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-16,21.784372551880235,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-17,15.240445502944375,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-18,16.870409527383107,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-19,20.81261713131873,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-20,19.943809404787377,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-21,16.793162843522964,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-22,19.27406620531607,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-23,20.1052989099062,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-24,9.838216265943412,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-25,10.28758207927552,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-26,13.955428578812898,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-27,15.009089941120457,climatology_2021_2025_monthday_mean
+complaint_type,Drug Activity,2026-01-28,16.432395783577586,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-01,71.50974492167143,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-02,74.89717348273089,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-03,73.15979825021597,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-04,68.63110560610687,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-05,116.90422876632708,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-06,107.38743152762801,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-07,107.66194117145564,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-08,116.19570483329431,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-09,88.48055536538604,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-10,66.97775310016853,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-11,69.55879838343459,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-12,110.35020640076294,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-13,114.30657727010653,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-14,109.07112859422573,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-15,100.53700028879724,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-16,89.05944302917273,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-17,66.3039261272259,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-18,61.9968481496662,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-19,79.40305329054209,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-20,110.39299148497442,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-21,111.17367396522894,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-22,103.94261833540666,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-23,94.25108044777583,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-24,67.30858664927392,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-25,65.28833053715299,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-26,118.68117719828912,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-27,107.58670026273691,climatology_2021_2025_monthday_mean
+complaint_type,ELECTRIC,2026-01-28,101.11046475017214,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-01,40.097652867717485,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-02,50.20348300035701,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-03,40.90953396226695,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-04,36.514813172014776,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-05,72.93162908353465,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-06,68.44482930293847,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-07,67.53209438240839,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-08,70.01692755926959,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-09,61.69420921367882,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-10,40.00189923857214,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-11,37.35762197332969,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-12,74.39787630649134,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-13,66.68175854403479,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-14,67.32959467569025,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-15,57.02397861665221,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-16,57.91967482938612,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-17,42.01424990814255,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-18,38.433156278009136,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-19,43.77010773535785,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-20,63.303250546664415,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-21,63.345435827098186,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-22,59.406646629288005,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-23,56.61325778826019,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-24,37.671036529053524,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-25,37.88500821680836,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-26,64.1490258028673,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-27,58.82362645839519,climatology_2021_2025_monthday_mean
+complaint_type,Elevator,2026-01-28,59.44789139591866,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-01,54.64997151416136,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-02,76.3943510487299,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-03,58.38328930172145,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-04,64.82660960542292,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-05,83.40975104575013,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-06,89.21081793646003,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-07,83.5887334961734,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-08,67.9404109961422,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-09,71.94566265137135,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-10,57.60060249692391,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-11,51.14943208865305,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-12,77.87545861139861,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-13,88.27787513737488,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-14,75.6198976108797,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-15,68.40526818447182,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-16,70.85456165750401,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-17,56.11090812831243,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-18,54.036800967018586,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-19,52.8347001108694,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-20,80.69532538826475,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-21,79.71098214497371,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-22,65.85026670588256,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-23,69.23412701700005,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-24,51.88591866917748,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-25,51.16303408216889,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-26,81.73546561714919,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-27,90.94423581938493,climatology_2021_2025_monthday_mean
+complaint_type,Encampment,2026-01-28,86.06183759822464,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-01,29.88611697173494,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-02,58.725874451953565,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-03,43.449110202615486,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-04,37.07640707339501,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-05,113.86022766001193,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-06,120.36550363119144,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-07,116.64902574109566,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-08,97.13477135557996,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-09,79.11679239060177,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-10,35.99877864836113,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-11,38.26913075688694,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-12,99.09648351647976,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-13,97.34436504599186,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-14,95.62700786259478,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-15,91.16864285670808,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-16,81.5163983721586,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-17,36.039990965326695,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-18,34.68886185787596,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-19,53.187030070626406,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-20,102.38798305793209,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-21,105.95162458684727,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-22,94.15246931521584,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-23,80.96592953228514,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-24,37.25598015915163,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-25,38.8729235723075,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-26,107.30618916022338,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-27,93.71526652767709,climatology_2021_2025_monthday_mean
+complaint_type,FLOORING/STAIRS,2026-01-28,96.32013631335725,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-01,23.811479174037387,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-02,30.768860197500754,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-03,27.16438765223377,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-04,28.511076864208746,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-05,34.614588049366546,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-06,29.734319121244635,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-07,31.340211824079173,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-08,27.78743150550257,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-09,30.677373575950924,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-10,26.534099008640464,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-11,29.725805897446122,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-12,30.26797796826304,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-13,29.184546874593575,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-14,30.09252964068893,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-15,28.846077056367808,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-16,29.269122188987616,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-17,27.484264838734905,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-18,27.672503150752984,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-19,25.580836752302424,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-20,29.499194721633952,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-21,28.34394677133979,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-22,29.576771131825215,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-23,27.869751093719458,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-24,28.61631397489069,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-25,27.462967776217905,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-26,31.44798893586531,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-27,30.25801227844716,climatology_2021_2025_monthday_mean
+complaint_type,Food Establishment,2026-01-28,28.5157211119463,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-01,26.332254028992892,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-02,49.60073897403188,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-03,43.29500203835892,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-04,34.554404055163154,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-05,48.79781339938463,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-06,50.20016959232387,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-07,50.917559669041374,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-08,49.60014639259215,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-09,55.830972977923985,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-10,38.82820930789454,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-11,38.113609795131055,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-12,48.756546684180485,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-13,57.8890924524468,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-14,59.92475941735257,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-15,55.51361714068511,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-16,59.09143479736515,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-17,46.592957552888784,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-18,35.60675515024604,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-19,24.098059246437497,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-20,43.86892694329916,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-21,62.05334480034303,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-22,68.2735910996429,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-23,62.3622121218435,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-24,48.54075338314376,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-25,47.1896921771741,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-26,48.33414544935147,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-27,67.49948391517168,climatology_2021_2025_monthday_mean
+complaint_type,For Hire Vehicle Complaint,2026-01-28,64.25233771564093,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-01,70.03866070146324,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-02,101.65406569625473,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-03,72.51368404555132,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-04,70.7617311094077,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-05,153.22721141139127,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-06,142.03469991683485,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-07,133.37547975009616,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-08,130.3247933004823,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-09,110.37474308740825,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-10,72.39644296018102,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-11,70.49322266379879,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-12,149.65041744369293,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-13,141.4613020214974,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-14,131.81807379720863,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-15,122.32465085344124,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-16,114.50464107646796,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-17,70.79928878305594,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-18,66.82462917435033,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-19,104.41848633799655,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-20,138.58069625837086,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-21,136.57354886667648,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-22,133.80178712439272,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-23,108.74319327855162,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-24,65.60312225673974,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-25,60.819312617290684,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-26,150.27341099416685,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-27,135.62730423616827,climatology_2021_2025_monthday_mean
+complaint_type,GENERAL,2026-01-28,130.110282155673,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-01,57.544937589975106,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-02,89.46706429150123,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-03,51.48896969330233,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-04,39.82894889736909,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-05,108.30669718903613,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-06,104.79687835554849,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-07,99.93117599796321,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-08,97.7584413722705,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-09,104.43303842291452,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-10,43.18542804852652,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-11,39.6548705197818,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-12,105.5242994770592,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-13,106.73337819954952,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-14,107.97123422266631,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-15,108.81077978928558,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-16,103.26974271172045,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-17,47.908082525026465,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-18,37.12749980732301,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-19,63.51241579110363,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-20,104.33418673447956,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-21,102.32675087881019,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-22,95.35180208850318,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-23,97.86158469782777,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-24,49.69225799046464,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-25,45.13530310933863,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-26,95.30968339320287,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-27,108.01893636513951,climatology_2021_2025_monthday_mean
+complaint_type,General Construction/Plumbing,2026-01-28,94.22531557778184,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-01,22.59268964476801,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-02,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-03,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-04,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-05,12.395290246732912,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-06,22.66782374348781,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-07,15.880386884514326,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-08,34.80440908257773,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-09,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-10,4.4412702573526435,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-11,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-12,0.8061175980023848,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-13,44.59686866990879,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-14,16.82207594684107,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-15,31.81881638961339,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-16,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-17,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-18,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-19,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-20,24.316933516378064,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-21,9.343394331570458,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-22,31.268493085794244,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-23,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-24,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-25,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-26,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-27,31.818855245508473,climatology_2021_2025_monthday_mean
+complaint_type,Graffiti,2026-01-28,7.8838320981194245,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-01,1729.1332002482359,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-02,1837.3122464511953,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-03,1984.9974530402988,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-04,1960.5027208037382,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-05,2026.5810770392789,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-06,2056.6993832033418,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-07,2032.3830049400037,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-08,2007.8771912817003,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-09,2061.689884955599,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-10,1949.139687540886,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-11,1955.79991531764,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-12,1879.7250692405876,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-13,1983.0790604801748,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-14,1882.7026469777634,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-15,1816.835836301465,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-16,1850.870154420262,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-17,1824.287634936802,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-18,1776.5034419121434,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-19,1844.6170516192653,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-20,1761.9932834500642,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-21,1784.4056169524383,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-22,1776.052137421524,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-23,1695.1463236588347,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-24,1594.6627381232897,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-25,1580.352012759274,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-26,1722.8646442588092,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-27,1762.1426621304695,climatology_2021_2025_monthday_mean
+complaint_type,HEAT/HOT WATER,2026-01-28,1606.7336361184348,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-01,30.529660422727037,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-02,44.168947563905775,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-03,37.13681108237495,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-04,28.712474465557023,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-05,47.96066330539733,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-06,45.469584755798145,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-07,47.99225937858169,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-08,46.5365932652682,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-09,52.646729293471765,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-10,44.61340474175947,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-11,39.807265873020356,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-12,52.19070062525331,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-13,51.1246842270097,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-14,53.74784497379956,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-15,48.05549182682365,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-16,52.877354803521996,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-17,40.66047945531615,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-18,36.25857614024381,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-19,31.07523567104607,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-20,50.50204278960479,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-21,50.136155719182504,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-22,47.095374334280514,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-23,51.489984435040284,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-24,41.92137975422181,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-25,38.95527377004677,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-26,51.07842259945878,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-27,47.15875728576052,climatology_2021_2025_monthday_mean
+complaint_type,Homeless Person Assistance,2026-01-28,46.91916595003539,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-01,62.2721458133587,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-02,74.45046707137062,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-03,61.58060921089353,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-04,55.866298828482954,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-05,101.60171829281236,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-06,88.35859595883319,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-07,81.5748549580617,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-08,87.49153507744586,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-09,72.50341472736264,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-10,54.02861673913119,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-11,48.24512383628029,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-12,95.15982025644145,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-13,82.31988821503641,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-14,79.7343546287629,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-15,83.48256883631893,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-16,72.92598095839989,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-17,63.13584778720951,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-18,46.55969650023221,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-19,62.12969754227484,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-20,82.50357785951962,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-21,74.08290120673458,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-22,77.14056165420115,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-23,71.1526527866652,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-24,55.997119084022835,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-25,47.51752913020687,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-26,93.40122334323569,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-27,82.76584643946659,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Dumping,2026-01-28,71.48208392237132,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-01,1231.4514122843934,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-02,1344.2426833537104,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-03,1313.5175700859081,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-04,1356.4734328794873,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-05,1473.2309932175126,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-06,1520.0033845760363,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-07,1584.0468855513113,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-08,1624.6048769872998,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-09,1626.994365977748,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-10,1491.2082206996383,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-11,1453.8236548940436,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-12,1503.2249041158973,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-13,1541.5616047925566,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-14,1547.2520475258348,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-15,1593.1906923675258,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-16,1545.9723051176625,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-17,1517.0247549386481,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-18,1461.6630575219372,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-19,1372.1939583805406,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-20,1491.6820177946092,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-21,1514.5203044161615,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-22,1507.3793309973753,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-23,1496.4328562815178,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-24,1408.8344299051057,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-25,1467.2613088406856,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-26,1551.061407209877,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-27,1582.3039671658637,climatology_2021_2025_monthday_mean
+complaint_type,Illegal Parking,2026-01-28,1565.8776951982422,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-01,26.059042895037617,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-02,31.32651492654461,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-03,22.30154050465301,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-04,33.0876032899952,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-05,48.178237230453654,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-06,48.47417887282649,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-07,43.97438971040811,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-08,54.32539360381803,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-09,34.57903456525759,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-10,28.47074701264149,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-11,29.496616363150466,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-12,47.33592034918968,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-13,46.68113175606899,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-14,41.758178102534785,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-15,45.82150918097297,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-16,27.81362599478148,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-17,24.782684270098066,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-18,37.04216507026174,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-19,28.178968620012387,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-20,48.12455188615325,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-21,46.957029628938166,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-22,42.32258664662864,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-23,32.93083540234654,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-24,30.84556612183657,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-25,31.0973358045925,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-26,55.41035365031906,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-27,40.78903648856371,climatology_2021_2025_monthday_mean
+complaint_type,Lead,2026-01-28,39.31917629272739,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-01,39.485576724511084,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-02,44.18002163502212,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-03,40.725510702327924,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-04,41.61716016809224,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-05,63.30512320178335,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-06,60.678168976641054,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-07,61.622007589284316,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-08,55.09961147591492,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-09,49.33125223119486,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-10,45.66995127821178,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-11,45.73120164711523,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-12,70.66423694989696,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-13,77.94582525931908,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-14,75.7644608211981,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-15,72.39905425796431,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-16,64.23434700946906,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-17,55.749018485585964,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-18,50.47555577927985,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-19,65.85592569359139,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-20,74.01628416369833,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-21,79.90711973197362,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-22,73.35262144714191,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-23,68.90154269837419,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-24,62.08721050070919,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-25,58.14140294753579,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-26,75.44023671943698,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-27,81.52109113059593,climatology_2021_2025_monthday_mean
+complaint_type,Maintenance or Facility,2026-01-28,82.69308351168331,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-01,22.870105148670593,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-02,95.47332353654612,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-03,134.18935417944914,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-04,82.39411945607009,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-05,32.733133010152734,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-06,85.77508926752981,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-07,105.16280354870483,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-08,146.47447628635769,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-09,120.37635679386227,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-10,88.24801406196299,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-11,87.40806509479955,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-12,52.947034409349065,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-13,87.39468064623422,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-14,98.01743297270788,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-15,136.09875080992563,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-16,129.2319911039542,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-17,80.79236202961252,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-18,58.4394888280706,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-19,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-20,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-21,0.0,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-22,16.07290679439371,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-23,87.07121609029004,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-24,76.67994935978248,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-25,77.50543966320126,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-26,48.09292724649965,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-27,95.84382834191743,climatology_2021_2025_monthday_mean
+complaint_type,Missed Collection,2026-01-28,92.74519753163402,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-01,104.17877063285351,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-02,110.90732108157098,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-03,119.05356137690366,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-04,123.72697343127588,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-05,154.2654337193102,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-06,161.13103848390534,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-07,154.88592598806235,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-08,154.94315368558318,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-09,149.53029975769317,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-10,153.63986438358123,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-11,132.5309505521798,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-12,160.92931187513176,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-13,171.43641649822746,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-14,186.72878612442872,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-15,186.11151702159276,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-16,168.91687140681938,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-17,161.6936095593425,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-18,124.82057335106036,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-19,157.88113760376177,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-20,171.48891918793495,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-21,191.73130169194354,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-22,178.51179022156956,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-23,159.19373599040966,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-24,151.58985704618811,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-25,121.58892765083748,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-26,165.56938612013494,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-27,187.72437145111985,climatology_2021_2025_monthday_mean
+complaint_type,Noise,2026-01-28,202.4450997223218,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-01,121.80221697949328,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-02,123.70994950956587,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-03,187.02964727958133,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-04,177.35607593794353,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-05,88.32358303711736,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-06,75.4267591756583,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-07,77.69728217679592,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-08,89.60910864508801,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-09,121.11592339615937,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-10,183.99928421480953,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-11,190.5257002786069,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-12,86.2126674654078,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-13,78.22240628949433,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-14,88.07641282444436,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-15,98.46432414319207,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-16,141.58449949354994,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-17,203.97719141296025,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-18,202.39200143773917,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-19,95.6428188571084,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-20,70.77548004864619,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-21,84.13869920367354,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-22,95.47919677529023,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-23,146.7904065504631,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-24,217.97971285644982,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-25,204.41469663996034,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-26,90.3161066633845,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-27,71.9059705337049,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Commercial,2026-01-28,82.00815433353975,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-01,29.870469325087374,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-02,41.674121351050346,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-03,27.092248672988987,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-04,43.247614933929945,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-05,43.4987693705328,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-06,42.9525882985038,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-07,49.37269247461025,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-08,42.31787518832244,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-09,30.02764000225048,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-10,26.62867145130418,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-11,35.93730469622101,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-12,49.90784843274737,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-13,48.41455276354184,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-14,53.26579751066711,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-15,61.055586755759855,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-16,54.206994890217125,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-17,43.35752977728665,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-18,64.75008588800434,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-19,53.097820421011576,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-20,61.428417081553235,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-21,62.98174786070663,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-22,65.43243683778074,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-23,61.11910344142865,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-24,47.423986372551546,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-25,36.58598180140145,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-26,63.2926795253401,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-27,58.86207260673112,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Helicopter,2026-01-28,56.18221457737315,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-01,1475.4735865454513,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-02,1287.7476603767934,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-03,1619.767742335737,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-04,1538.1842833004114,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-05,1212.788255795121,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-06,1134.6192898000313,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-07,935.6404081588393,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-08,1030.5649380613693,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-09,1242.300655494849,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-10,1375.5309783921127,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-11,1432.305808216236,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-12,1175.160969557202,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-13,1026.9152600452733,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-14,866.3060925468227,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-15,992.8671168462847,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-16,975.1611591749881,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-17,1314.7087393801758,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-18,1359.689471371915,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-19,1183.5541822628563,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-20,1088.6658525741218,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-21,977.0959068326409,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-22,985.407370882779,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-23,1175.9708040440319,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-24,1333.0859044040963,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-25,1361.6894449967565,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-26,1025.9594924400167,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-27,1070.7213824494258,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Residential,2026-01-28,976.1789661784023,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-01,247.33831069199934,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-02,142.79198689132306,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-03,181.77574750573706,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-04,178.20889617373686,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-05,98.32036599338949,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-06,95.05929843240875,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-07,96.50800945154478,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-08,120.14246670938216,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-09,135.24450678553882,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-10,179.7442187061733,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-11,179.19017725357304,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-12,101.47265608088975,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-13,106.54348345496678,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-14,104.43341452016685,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-15,113.49326712260155,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-16,130.2193088109832,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-17,179.63531332685085,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-18,174.06140362816706,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-19,165.03605556438887,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-20,90.61538908701198,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-21,107.05210699221684,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-22,116.66803920349598,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-23,130.13375342324412,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-24,182.4644394075383,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-25,180.57097344462056,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-26,102.58644019405213,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-27,103.88854496407131,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Street/Sidewalk,2026-01-28,109.75824872602739,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-01,85.59230015811299,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-02,80.73583109144185,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-03,76.87853795187412,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-04,74.77034932168502,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-05,73.13697217630563,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-06,78.49711566296837,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-07,79.64673901323823,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-08,75.9210199398877,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-09,85.0739964407057,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-10,85.98267769067833,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-11,84.21134914662657,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-12,77.2198471074594,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-13,83.03695416899403,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-14,88.01253423887943,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-15,96.27215924383846,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-16,88.34192650867735,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-17,96.05378173393589,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-18,88.83460803459963,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-19,88.92866378318107,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-20,83.95443749920422,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-21,97.43873263709982,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-22,92.75445670951729,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-23,93.45780292914297,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-24,86.04613857891309,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-25,90.68977145692322,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-26,83.0174949619497,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-27,91.2790320771831,climatology_2021_2025_monthday_mean
+complaint_type,Noise - Vehicle,2026-01-28,90.22760688983058,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-01,53.289654377768116,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-02,57.687286823540816,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-03,55.23760531860217,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-04,60.25853897191264,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-05,58.06854245151833,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-06,57.97902324146993,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-07,59.78303717598568,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-08,59.42328489115292,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-09,54.85310645875516,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-10,55.128015418210545,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-11,54.34303499888192,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-12,57.9478355548307,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-13,61.147194159112225,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-14,59.570000016138366,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-15,60.06253552770754,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-16,60.88731183672181,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-17,56.70355494441758,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-18,52.64433131751402,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-19,53.26090657720014,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-20,57.85903812757885,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-21,54.731744134587196,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-22,58.38753046352842,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-23,57.31193920459115,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-24,54.89005905424648,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-25,55.702581411770154,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-26,59.520776741212345,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-27,57.7004286956126,climatology_2021_2025_monthday_mean
+complaint_type,Non-Emergency Police Matter,2026-01-28,56.16467431331802,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-01,17.36076286534522,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-02,31.54365836898287,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-03,21.56690341809793,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-04,20.443175541635224,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-05,38.752261186987475,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-06,45.45585312913341,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-07,48.032773134642476,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-08,40.234778393965136,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-09,41.639803435345,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-10,23.59558004366323,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-11,21.362409268440558,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-12,46.72383688459016,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-13,48.8876050666497,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-14,43.17671862209036,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-15,45.08381074012124,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-16,48.83260750800504,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-17,23.609734663400207,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-18,21.031717287773574,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-19,29.699701898808794,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-20,52.591714640690356,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-21,52.99080075318301,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-22,50.52305307537567,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-23,49.651151050473615,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-24,24.44067261446627,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-25,22.779206435414622,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-26,45.25142397451961,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-27,55.38175221954201,climatology_2021_2025_monthday_mean
+complaint_type,Obstruction,2026-01-28,54.00004748760588,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-01,13.346482542149255,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-02,15.817913051345473,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-03,8.421995361395323,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-04,8.456177828825567,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-05,20.010066527299397,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-06,18.62783019607104,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-07,17.02796004183961,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-08,20.390330900062573,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-09,18.27859065196301,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-10,8.832395049653343,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-11,6.935471408138024,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-12,19.198127949998163,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-13,20.020929293972124,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-14,17.692381829784093,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-15,19.0460820179797,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-16,16.29261981776195,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-17,6.961827068989192,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-18,5.782101022480178,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-19,18.507543825296885,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-20,21.333461330012426,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-21,18.26112763334603,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-22,19.671320590491746,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-23,16.433540836786335,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-24,6.901557939600866,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-25,5.501072367154504,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-26,19.417049914962256,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-27,19.860661471084423,climatology_2021_2025_monthday_mean
+complaint_type,Overgrown Tree/Branches,2026-01-28,18.66803565231258,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-01,105.44043201110591,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-02,150.2825956744463,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-03,107.32990857889536,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-04,95.80291763799649,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-05,235.92022218640716,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-06,217.3974318474847,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-07,206.2640463292538,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-08,221.6201950424751,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-09,177.9632923785929,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-10,110.86982222229585,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-11,91.18675150242885,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-12,217.18326236904292,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-13,212.77153643075744,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-14,208.31524507952767,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-15,202.5821712451864,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-16,183.37802776535898,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-17,91.54465141233443,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-18,84.42354151897953,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-19,115.66103710769612,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-20,247.9774551762783,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-21,220.44169299780737,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-22,203.95194755321234,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-23,176.63104995312412,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-24,93.08037524032348,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-25,92.18865288427592,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-26,221.38224515114996,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-27,220.66627907282168,climatology_2021_2025_monthday_mean
+complaint_type,PAINT/PLASTER,2026-01-28,198.90304959297075,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-01,131.56453822293162,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-02,196.25887769084966,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-03,158.37930425040088,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-04,130.36754387986238,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-05,276.7225164009809,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-06,238.85145254657124,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-07,233.7021282727539,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-08,249.97098651353716,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-09,216.1841656190418,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-10,139.84388102426138,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-11,126.88075416244843,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-12,276.73699139043356,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-13,230.6520393911904,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-14,233.69349914353808,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-15,234.08088596353588,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-16,227.4270515091124,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-17,168.3805657596307,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-18,152.40077168785803,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-19,206.20941790866513,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-20,269.4276522943338,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-21,239.15096037789635,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-22,232.83114350311658,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-23,206.21316393554113,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-24,144.31863635009609,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-25,127.2403825926612,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-26,286.57932582781336,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-27,256.26051526742185,climatology_2021_2025_monthday_mean
+complaint_type,PLUMBING,2026-01-28,226.9454813740153,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-01,29.631179391780535,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-02,29.22255343700241,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-03,18.31394839888029,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-04,24.31677545682158,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-05,38.81549338525829,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-06,33.37621182227201,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-07,29.07104718458422,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-08,34.34213252262149,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-09,30.993353715608322,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-10,23.114621066586576,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-11,27.91535653446467,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-12,39.895341503368186,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-13,39.34341922046176,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-14,31.700419355376958,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-15,35.675242977357996,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-16,34.271581717238064,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-17,25.162589791478325,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-18,28.661275922228466,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-19,39.903989573971266,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-20,46.844148248701416,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-21,41.606557758318864,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-22,41.32321908477031,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-23,43.159780390907216,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-24,26.915888356590088,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-25,26.665843644573222,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-26,47.89167930617238,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-27,48.98989178664941,climatology_2021_2025_monthday_mean
+complaint_type,Residential Disposal Complaint,2026-01-28,43.777291363861764,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-01,31.94098097105893,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-02,43.06168735401549,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-03,29.09066995188511,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-04,24.053127234682858,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-05,41.6476978123764,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-06,51.7167798518515,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-07,41.56630972680505,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-08,40.98707496607046,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-09,41.491820789116986,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-10,33.29505025519855,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-11,29.15124382471869,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-12,41.08883373627414,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-13,43.17608393019092,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-14,41.36493106182262,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-15,40.747441697255795,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-16,41.00899173020234,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-17,33.14536416902473,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-18,25.71212096873108,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-19,30.896655653032422,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-20,36.61507918379078,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-21,40.92786767726412,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-22,42.67422221039972,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-23,38.20545079324972,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-24,31.338106591984914,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-25,24.191674175603133,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-26,41.67004293667263,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-27,44.13413633140513,climatology_2021_2025_monthday_mean
+complaint_type,Rodent,2026-01-28,38.32852399361169,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-01,9.44017558771386,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-02,21.01112983496777,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-03,9.00968362380768,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-04,10.41193456058215,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-05,36.10238650948765,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-06,33.32974671634046,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-07,35.453062245461716,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-08,33.832728484165976,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-09,25.41326031224903,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-10,14.554532297320645,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-11,14.390393438361587,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-12,28.621190908349746,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-13,25.201580738714025,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-14,26.98767549976549,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-15,28.998773857546325,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-16,26.682183605927026,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-17,16.884616876930686,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-18,13.800211297378288,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-19,18.89601751852597,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-20,33.1161175699838,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-21,30.291969174660576,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-22,25.55724912482477,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-23,26.583917252827725,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-24,17.04724285263282,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-25,14.90648903785185,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-26,30.303690704700376,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-27,28.278769432984515,climatology_2021_2025_monthday_mean
+complaint_type,Root/Sewer/Sidewalk Condition,2026-01-28,25.372753238464558,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-01,14.54328793928661,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-02,29.39736741860893,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-03,17.73301452928288,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-04,16.76883502396946,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-05,40.62250977141405,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-06,44.652868534215415,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-07,45.09273774992379,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-08,44.898446544529435,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-09,36.62387282403091,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-10,19.701770152129416,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-11,18.110999784510085,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-12,51.67309244728467,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-13,51.805651169538585,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-14,53.40562987825658,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-15,48.22330227406088,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-16,42.82383734607265,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-17,23.28192948652455,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-18,19.358220948259532,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-19,18.689146520900017,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-20,55.48883064554574,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-21,55.256426281612455,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-22,51.89484808372961,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-23,38.45256313308735,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-24,14.558412506025187,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-25,13.461076139238093,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-26,51.87262465185594,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-27,43.153406773094886,climatology_2021_2025_monthday_mean
+complaint_type,SAFETY,2026-01-28,47.21671273295157,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-01,83.2207349598986,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-02,90.48513572136184,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-03,64.94873553899568,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-04,54.363337970092125,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-05,96.1530247764424,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-06,92.34619880917326,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-07,106.45132681571405,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-08,90.18833821311935,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-09,81.16535471541002,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-10,64.15968447560297,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-11,56.79200513813271,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-12,111.93938588416962,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-13,156.11861852624355,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-14,121.797860585074,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-15,104.67003375656542,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-16,77.90393771038755,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-17,63.20127216998557,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-18,64.24979107551907,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-19,62.91776115554421,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-20,93.26236169065128,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-21,95.61913089445864,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-22,90.19546754333844,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-23,79.05512044986783,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-24,55.12119708740809,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-25,63.37990374531661,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-26,107.3328102669694,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-27,96.70320504021164,climatology_2021_2025_monthday_mean
+complaint_type,Sewer,2026-01-28,86.93634767635088,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-01,29.347915909522968,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-02,51.05258737363734,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-03,26.145960221978747,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-04,26.54613922825499,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-05,77.37003250148355,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-06,68.82751524617451,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-07,74.4085155082594,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-08,73.0125839006163,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-09,57.03138696898247,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-10,30.720194899112848,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-11,29.564800356324906,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-12,72.09769131790362,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-13,64.88240996820824,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-14,63.96929228608823,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-15,72.54884833157024,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-16,56.98587537205412,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-17,23.478662770957524,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-18,20.738951721407524,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-19,36.75539643619569,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-20,67.254348739638,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-21,73.24186418089914,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-22,69.24412872525619,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-23,58.89992924585347,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-24,25.60591358679522,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-25,22.756966437159118,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-26,79.89055419969925,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-27,70.18850670322085,climatology_2021_2025_monthday_mean
+complaint_type,Sidewalk Condition,2026-01-28,63.871138266701415,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-01,134.33730004863634,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-02,127.96480940289563,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-03,85.31542160568246,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-04,107.72488083891149,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-05,222.85807728628765,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-06,236.82894915298414,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-07,247.2726086496942,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-08,225.25740574043533,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-09,152.76820271808484,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-10,91.84739684785,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-11,127.48093419167658,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-12,223.5952698435474,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-13,236.44103941623388,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-14,221.44914066446208,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-15,205.41460246277265,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-16,167.93510490975507,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-17,100.9313991079518,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-18,94.82201686287289,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-19,149.6866790003023,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-20,223.55829920764296,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-21,227.41004030656742,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-22,232.657432230789,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-23,166.16833966440734,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-24,98.543779701329,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-25,125.67766478511045,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-26,269.3554602741082,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-27,275.2041027158346,climatology_2021_2025_monthday_mean
+complaint_type,Street Condition,2026-01-28,245.23018864341392,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-01,48.474832421601405,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-02,90.6612851659227,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-03,59.69823494614259,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-04,54.25983987466374,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-05,122.94158183834766,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-06,117.4095330046926,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-07,115.72089796565311,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-08,108.11439479014051,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-09,107.89009499835687,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-10,60.39568746351183,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-11,53.756340081577406,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-12,123.24080106747695,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-13,124.08223590853461,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-14,112.53590222661181,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-15,109.4329893582808,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-16,112.22621619263485,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-17,59.932444023680894,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-18,52.88830060391406,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-19,30.1994503595222,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-20,106.44036355578417,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-21,119.36685705257186,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-22,118.2412713645745,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-23,122.95681024363128,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-24,62.29877878303727,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-25,55.19575339237802,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-26,118.31296348483406,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-27,121.7120014643027,climatology_2021_2025_monthday_mean
+complaint_type,Street Light Condition,2026-01-28,123.67816128168633,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-01,91.11666703436697,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-02,133.13585135244958,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-03,102.26574038768491,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-04,92.32912763654693,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-05,135.39921513633178,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-06,132.86902700731957,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-07,163.96470108286775,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-08,176.07120804830632,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-09,184.89422628908065,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-10,139.72085612724413,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-11,97.22671014187672,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-12,150.3392392652456,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-13,169.2116175082034,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-14,160.9480768775492,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-15,162.01128027470733,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-16,159.45112114179156,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-17,117.18169095280699,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-18,98.4259647083722,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-19,96.0702529010482,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-20,151.37652339598583,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-21,182.06332596888313,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-22,203.9579243031534,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-23,165.21134803944165,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-24,113.18377115890233,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-25,98.24500291225245,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-26,150.7834000146334,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-27,193.92194264570824,climatology_2021_2025_monthday_mean
+complaint_type,Traffic Signal Condition,2026-01-28,191.99947424671083,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-01,214.09582728965802,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-02,301.0610361635688,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-03,194.00272402261044,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-04,197.29832613797936,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-05,408.81582411397295,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-06,375.5094483502029,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-07,367.24408698453385,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-08,371.5465811993857,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-09,326.11078879938015,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-10,202.4720332858369,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-11,189.56793543966603,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-12,429.4655706404593,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-13,380.09649616555595,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-14,360.31981901193836,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-15,321.25771724883566,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-16,309.8912047227644,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-17,189.03138682850425,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-18,185.74441175717746,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-19,226.37382310289755,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-20,378.88620028175814,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-21,368.1124189914859,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-22,371.74617046636024,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-23,316.78383685995146,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-24,185.8714131826773,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-25,188.75818819686054,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-26,408.17400487136035,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-27,353.7841093484884,climatology_2021_2025_monthday_mean
+complaint_type,UNSANITARY CONDITION,2026-01-28,351.24400936731644,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-01,75.71856389833424,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-02,111.90365323360764,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-03,74.94094008774518,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-04,77.362574274049,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-05,159.48763867786025,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-06,151.1451234229474,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-07,146.20017450418214,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-08,131.87017851788053,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-09,127.01224445411786,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-10,82.82750141815664,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-11,80.88835484579042,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-12,147.80922581351382,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-13,129.87748577381458,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-14,124.39387477102856,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-15,120.19898508616988,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-16,117.27969323134214,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-17,74.38389762958448,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-18,63.46790671259663,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-19,95.982296487668,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-20,145.044951012796,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-21,135.69145088568413,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-22,136.54411757755207,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-23,126.30983653595544,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-24,72.27120345654392,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-25,74.97189725682034,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-26,147.11826369892822,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-27,132.6590358464384,climatology_2021_2025_monthday_mean
+complaint_type,WATER LEAK,2026-01-28,121.97799162691236,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-01,197.26362195821193,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-02,266.7278645207599,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-03,298.9895753479261,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-04,350.34159221999363,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-05,379.8692128839042,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-06,316.56044210748615,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-07,383.3267801043121,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-08,318.72441498149294,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-09,316.7243408319859,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-10,285.66375035439546,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-11,290.4620589359485,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-12,348.85198955582075,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-13,303.64288374791454,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-14,357.947180664769,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-15,313.19834666217406,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-16,350.24158568807144,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-17,292.2241818200253,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-18,315.07381732054904,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-19,373.3862967321752,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-20,346.9327482869738,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-21,338.23409252112793,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-22,346.9852556297297,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-23,342.4249237256696,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-24,310.20287421177994,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-25,318.8336980272732,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-26,388.3126668528347,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-27,341.9785193905362,climatology_2021_2025_monthday_mean
+complaint_type,Water System,2026-01-28,361.86251978322844,climatology_2021_2025_monthday_mean

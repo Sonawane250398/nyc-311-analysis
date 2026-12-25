@@ -1,0 +1,16 @@
+complaint_type,n_repeat_after_closure,median_closure_gap_days,p25_days,p75_days
+Illegal Parking,1313946,2.75,0.77,8.41
+Noise - Residential,1051666,1.78,0.26,6.93
+Noise - Street/Sidewalk,521685,2.37,0.37,8.03
+HEAT/HOT WATER,460711,3.63,1.01,9.56
+Blocked Driveway,296966,4.91,0.83,13.73
+Noise - Commercial,198622,2.34,0.62,7.07
+Request Large Bulky Item Collection,161867,5.6,1.97,12.66
+Noise - Vehicle,159976,2.12,0.29,8.25
+Abandoned Vehicle,110716,2.63,0.54,8.78
+Non-Emergency Police Matter,83975,2.04,0.6,7.27
+Street Condition,78761,5.34,1.18,12.95
+Water System,72278,1.98,0.39,7.79
+UNSANITARY CONDITION,65649,7.06,2.8,13.62
+Encampment,61871,1.33,0.21,5.94
+Noise,51319,5.87,1.7,12.99
