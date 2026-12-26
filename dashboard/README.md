@@ -53,11 +53,10 @@ curl http://localhost:8765/   # HTTP 200
 Every chart carries a one-line takeaway quoting the verified session
 findings.
 
-## Deployment (not done in Session 7)
+## Deployment
 
-The app deploys to **Streamlit Community Cloud** once the project repo is
-on GitHub: point a new Streamlit Cloud app at `dashboard/app.py` in the
-repo, with `data/analysis/` committed alongside it (the app resolves the
-data directory relative to its own path). A `requirements.txt` with
-`streamlit`, `pandas` and `altair` will be needed at deploy time. No push
-or deployment was performed in this session.
+Deployed on **Streamlit Community Cloud** (Dec 25, 2026):
+https://nyc-311-analysis25.streamlit.app - a Streamlit Cloud app pointed
+at `dashboard/app.py` in this repo, with `data/analysis/` committed
+alongside it (the app resolves the data directory relative to its own
+path) and dependencies installed from the repo-root `requirements.txt`.

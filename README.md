@@ -14,6 +14,9 @@ and a gradient boosting forecaster reached 8.11% MAPE on citywide daily
 volume in a 12-month backtest, against 10.07% for a seasonal-naive
 baseline. A 7-view Streamlit dashboard presents the findings.
 
+**Live dashboard:** https://nyc-311-analysis25.streamlit.app (deployed
+on Streamlit Community Cloud, Dec 25, 2026)
+
 ## Dataset
 
 - **Source:** NYC Open Data (Socrata), dataset `erm2-nwe9`, "311 Service
@@ -141,9 +144,8 @@ Views (7): Overview; Resolution performance; Repeat demand; Backlog;
 DSNY Graffiti SLA (labeled as that program only; there is deliberately
 no citywide "% closed after due_date" KPI); Forecast (2025 backtest and
 the Jan 1-28, 2026 forward forecast, with weather caveats shown); and
-Methods & caveats. The app is verified running locally but is not
-deployed: Streamlit Community Cloud deployment is the step after this
-repo reaches GitHub.
+Methods & caveats. The app is deployed on Streamlit Community Cloud
+(Dec 25, 2026): https://nyc-311-analysis25.streamlit.app
 
 ## Repo map
 
@@ -232,4 +234,4 @@ one-line resume claim.
 
 - Analyzed 19.7M NYC 311 service requests (2020-2025) in Python and SQL (DuckDB over partitioned Parquet), using strict same-location, same-complaint-type record linkage to show that 48.8% of all requests are 30-day repeats, and that 59.0% of repeats were filed a median of 2.97 days after the earlier request had already been closed.
 - Forecasted daily NYC 311 demand with LightGBM gradient boosting on lag, calendar, holiday, and NOAA weather features, reaching 8.11% MAPE citywide on a 12-month rolling-origin backtest vs 10.07% for a seasonal-naive baseline, with a median complaint-category MAPE of 18.2% vs 27.1%.
-- Built a 7-view Streamlit dashboard over precomputed aggregates from the 19.7M-row dataset, covering resolution performance, repeat demand, backlog, a program-scoped SLA view, and backtested forecasts, with methods and data caveats documented in the app itself.
+- Built and deployed a 7-view Streamlit dashboard over precomputed aggregates from the 19.7M-row dataset, covering resolution performance, repeat demand, backlog, a program-scoped SLA view, and backtested forecasts, with methods and data caveats documented in the app itself (live: https://nyc-311-analysis25.streamlit.app).
